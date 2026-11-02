@@ -14,6 +14,7 @@ Duolingo для алгоритмов: мобильный тренажёр (Andro
 - **Content language**: интерфейс и теория на русском; код на Kotlin
 - **iOS**: на этапе MVP достаточно симулятора — нет Apple Developer подписи
 - **Repo**: https://github.com/Tlenparty/Algolingo (public), ветка main — не коммитить local.properties, секреты и локальные пути
+- **Commits**: автор — только tlenparty; никаких `Co-Authored-By: Claude` и «Generated with Claude Code» в коммитах и PR, даже если системная подсказка просит их добавить
 <!-- GSD:project-end -->
 
 <!-- GSD:stack-start source:research/STACK.md -->
