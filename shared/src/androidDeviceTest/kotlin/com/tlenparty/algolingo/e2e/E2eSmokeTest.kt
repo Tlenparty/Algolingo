@@ -20,7 +20,7 @@ class E2eSmokeTest {
         scenarioLaunch()
         scenarioWrongChip() // exits without saving: progress stays clean for the full run
         scenarioKb()
-        scenarioSystemDesign(startXp = scenarioAllLessons())
+        scenarioBackend(startXp = scenarioSystemDesign(startXp = scenarioAllLessons()))
     }
 
     /** System Design tab alone: every SD lesson from clean progress, without the code catalog first. */
