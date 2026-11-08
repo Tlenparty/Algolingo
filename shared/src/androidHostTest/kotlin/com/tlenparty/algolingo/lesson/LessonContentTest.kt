@@ -175,14 +175,37 @@ class LessonContentTest {
         // unannotated id → required=false request param → null into a primitive long → 500
         assertTrue(why("be0.3", "id: Long").let { w -> w.isNotEmpty() && w.all { "500" in it && "400" !in it } })
         // NoteNotFound without advice is a 500 too: the gain is a clear cause, not a friendlier status
-        assertTrue(why("be0.2", "!!").all { "лог" in it })
+        assertTrue(why("be0.2", "!!").let { w -> w.isNotEmpty() && w.all { "лог" in it } })
         assertTrue(beLesson("be0.2").solution.pitfalls.none { "клиент увидит 500" in it })
         // @Controller with an object return resolves a view by request path, not by the returned value
-        assertTrue(why("be0.3", "@Controller").all { "по пути запроса" in it })
-        assertTrue(why("be0.1", "text/html").all { "415" in it })
+        assertTrue(why("be0.3", "@Controller").let { w -> w.isNotEmpty() && w.all { "по пути запроса" in it } })
+        assertTrue(why("be0.1", "text/html").let { w -> w.isNotEmpty() && w.all { "415" in it } })
         // idempotency = same server state, not the same response
         val be01 = File(contentDir, "be/be0.1.json").readText()
         assertTrue("тот же результат" !in be01 && "не меняет результат" !in be01)
         assertTrue("состояние" in be01)
+    }
+
+    /** A chip's own why is written for one slot; placed elsewhere it can lie, so every hole names every wrong chip. */
+    @Test
+    fun everyBeHoleExplainsEveryWrongChip() {
+        val missing = catalogIds("be/index.json").flatMap { e ->
+            beLesson(e.id).exercises.flatMap { ex ->
+                ex.holes.flatMapIndexed { h, hole ->
+                    val right = hole.ok + hole.acceptable.map { it.text }
+                    ex.bank.map { it.text }.distinct().filter { it !in right && it !in hole.wrongWhy }.map { "${ex.id} hole $h: '$it'" }
+                }
+            }
+        }
+        assertEquals(emptyList(), missing)
+    }
+
+    @Test
+    fun be03StatusHoleIsTheConstant() {
+        val l = beLesson("be0.3")
+        val last = l.exercises.last()
+        assertTrue(last.holes.any { it.ok.first() == "CREATED" })
+        assertTrue(last.segments.any { it.endsWith("@ResponseStatus(HttpStatus.") })
+        assertTrue(l.exercises.none { ex -> ex.bank.any { it.text == "@RequestParam" } })
     }
 }
