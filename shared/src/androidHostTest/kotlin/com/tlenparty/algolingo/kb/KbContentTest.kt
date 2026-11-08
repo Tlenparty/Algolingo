@@ -64,6 +64,10 @@ class KbContentTest {
             assertTrue("> [!tip] Аналогия из Android" in text, "${it.title}: no Android analogy")
         }
         assertTrue("[[02 HTTP]]" in File(dir, be[1].file).readText())
+        val all = be.joinToString("\n") { File(dir, it.file).readText() }
+        assertTrue("будет 400" !in all, "bare param is a 500, not a 400")
+        assertTrue("не меняет результат" !in all, "idempotency is about server state")
+        assertTrue("устарело" !in all, "field injection is discouraged, not deprecated")
     }
 
     @Test

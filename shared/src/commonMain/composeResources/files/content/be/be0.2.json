@@ -86,6 +86,7 @@
    "segments": [
     "// Случай 1: get(7) → Note(7, \"Купить хлеб\")\n// Случай 2: get(99) → NoteNotFound\ndata class Note(val id: Long, val title: String)\n\nclass NoteNotFound(id: Long) : RuntimeException(\"Нет заметки $id\")\n\n// контракт хранилища: сервис знает только его\ninterface NoteRepository {\n    fun find(id: Long): Note?\n}\n\n// бин слоя данных\n@Repository\nclass InMemoryNoteRepository : NoteRepository {\n    private val notes = mapOf(7L to Note(7, \"Купить хлеб\"))\n    override fun find(id: Long): Note? = notes[id]\n}\n\n// бин бизнес-логики\n",
     "\nclass NoteService(",
+    " repo: ",
     ") {\n    fun get(id: Long): Note = repo.find(id) ?: throw NoteNotFound(id)\n}"
    ],
    "holes": [
@@ -100,23 +101,36 @@
       }
      ],
      "wrongWhy": {
-      "private val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина",
-      "val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина"
+      "private val": "это начало параметра; над классом нужна аннотация бина",
+      "val": "это начало параметра; над классом нужна аннотация бина",
+      "NoteRepository": "это тип параметра; над классом нужна аннотация бина"
      }
     },
     {
      "ok": [
-      "private val repo: NoteRepository"
+      "private val"
      ],
      "acceptable": [
       {
-       "text": "val repo: NoteRepository",
+       "text": "val",
        "note": "работает, но repo станет публичным свойством: контроллер сможет полезть в хранилище в обход сервиса"
       }
      ],
      "wrongWhy": {
-      "@Service": "аннотация ставится над классом, а здесь параметр-зависимость",
-      "@Component": "аннотация ставится над классом, а здесь параметр-зависимость"
+      "@Service": "аннотация ставится над классом, а здесь объявление параметра",
+      "@Component": "аннотация ставится над классом, а здесь объявление параметра",
+      "NoteRepository": "тип идёт после имени: `repo: NoteRepository`; здесь `private val`"
+     }
+    },
+    {
+     "ok": [
+      "NoteRepository"
+     ],
+     "wrongWhy": {
+      "@Service": "аннотация ставится над классом, а здесь тип зависимости",
+      "@Component": "аннотация ставится над классом, а здесь тип зависимости",
+      "private val": "это модификаторы, а здесь тип зависимости",
+      "val": "это модификатор, а здесь тип зависимости"
      }
     }
    ],
@@ -128,29 +142,28 @@
      "text": "@Component"
     },
     {
-     "text": "private val repo: NoteRepository"
+     "text": "private val"
     },
     {
-     "text": "val repo: NoteRepository"
+     "text": "val"
+    },
+    {
+     "text": "NoteRepository"
     },
     {
      "text": "@Controller",
      "why": "бин создастся, но это метка веб-слоя: он принимает HTTP, а бизнес-логика живёт в @Service"
     },
     {
-     "text": "@Bean",
-     "why": "@Bean ставят на метод внутри @Configuration; на классе не скомпилируется"
-    },
-    {
-     "text": "private val repo = InMemoryNoteRepository()",
-     "why": "сервис сам создаёт зависимость: DI обойдён, в тесте не подменить фейком"
-    },
-    {
-     "text": "@Autowired lateinit var repo: NoteRepository",
+     "text": "lateinit var",
      "why": "lateinit в конструкторе не скомпилируется; field injection пишут в теле класса, и то не советуют: нельзя val, без Spring класс не собрать"
     },
     {
-     "text": "private val repo: InMemoryNoteRepository",
+     "text": "private var",
+     "why": "зависимость можно будет переприсвоить посреди работы; её объявляют val"
+    },
+    {
+     "text": "InMemoryNoteRepository",
      "why": "зависимость от реализации, а не от интерфейса: перейти на базу — значит править сервис"
     }
    ],
@@ -165,6 +178,7 @@
     "// Случай 1: get(7) → Note(7, \"Купить хлеб\")\n// Случай 2: get(99) → NoteNotFound\ndata class Note(val id: Long, val title: String)\n\nclass NoteNotFound(id: Long) : RuntimeException(\"Нет заметки $id\")\n\n// контракт хранилища: сервис знает только его\ninterface NoteRepository {\n    fun find(id: Long): Note?\n}\n\n// бин слоя данных\n",
     "\nclass InMemoryNoteRepository : NoteRepository {\n    private val notes = mapOf(7L to Note(7, \"Купить хлеб\"))\n    override fun find(id: Long): Note? = notes[id]\n}\n\n// бин бизнес-логики\n",
     "\nclass NoteService(",
+    " repo: ",
     ") {\n    fun get(id: Long): Note = repo.find(id) ",
     "\n}"
    ],
@@ -181,7 +195,9 @@
      ],
      "wrongWhy": {
       "@Service": "@Service — для бизнес-логики; хранилище помечают @Repository",
-      "private val repo: NoteRepository": "это параметр сервиса; над классом нужна аннотация бина",
+      "private val": "это начало параметра; над классом нужна аннотация бина",
+      "val": "это начало параметра; над классом нужна аннотация бина",
+      "NoteRepository": "это интерфейс; над классом-реализацией нужна аннотация бина",
       "?: throw NoteNotFound(id)": "это кусок выражения; над классом нужна аннотация бина"
      }
     },
@@ -197,26 +213,41 @@
      ],
      "wrongWhy": {
       "@Repository": "@Repository — для слоя данных: Spring ещё переводит в нём ошибки базы; сервис — бизнес-логика",
-      "private val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина",
-      "val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина",
+      "private val": "это начало параметра; над классом нужна аннотация бина",
+      "val": "это начало параметра; над классом нужна аннотация бина",
+      "NoteRepository": "это тип параметра; над классом нужна аннотация бина",
       "?: throw NoteNotFound(id)": "это кусок выражения; над классом нужна аннотация бина"
      }
     },
     {
      "ok": [
-      "private val repo: NoteRepository"
+      "private val"
      ],
      "acceptable": [
       {
-       "text": "val repo: NoteRepository",
+       "text": "val",
        "note": "работает, но repo станет публичным свойством: контроллер сможет полезть в хранилище в обход сервиса"
       }
      ],
      "wrongWhy": {
-      "@Service": "аннотация ставится над классом, а здесь параметр-зависимость",
-      "@Component": "аннотация ставится над классом, а здесь параметр-зависимость",
-      "@Repository": "аннотация ставится над классом, а здесь параметр-зависимость",
-      "?: throw NoteNotFound(id)": "это кусок выражения, а здесь параметр конструктора"
+      "@Service": "аннотация ставится над классом, а здесь объявление параметра",
+      "@Component": "аннотация ставится над классом, а здесь объявление параметра",
+      "@Repository": "аннотация ставится над классом, а здесь объявление параметра",
+      "NoteRepository": "тип идёт после имени: `repo: NoteRepository`; здесь `private val`",
+      "?: throw NoteNotFound(id)": "это кусок выражения, а здесь объявление параметра"
+     }
+    },
+    {
+     "ok": [
+      "NoteRepository"
+     ],
+     "wrongWhy": {
+      "@Service": "аннотация ставится над классом, а здесь тип зависимости",
+      "@Component": "аннотация ставится над классом, а здесь тип зависимости",
+      "@Repository": "аннотация ставится над классом, а здесь тип зависимости",
+      "private val": "это модификаторы, а здесь тип зависимости",
+      "val": "это модификатор, а здесь тип зависимости",
+      "?: throw NoteNotFound(id)": "это кусок выражения, а здесь тип зависимости"
      }
     },
     {
@@ -227,7 +258,9 @@
       "@Repository": "аннотация ставится над классом, а здесь конец выражения",
       "@Service": "аннотация ставится над классом, а здесь конец выражения",
       "@Component": "аннотация ставится над классом, а здесь конец выражения",
-      "private val repo: NoteRepository": "это параметр конструктора, а здесь конец выражения"
+      "private val": "это модификаторы параметра, а здесь конец выражения",
+      "val": "это модификатор параметра, а здесь конец выражения",
+      "NoteRepository": "это тип, а здесь конец выражения: что делать, если find вернул null"
      }
     }
    ],
@@ -242,34 +275,33 @@
      "text": "@Component"
     },
     {
-     "text": "private val repo: NoteRepository"
+     "text": "private val"
+    },
+    {
+     "text": "val"
+    },
+    {
+     "text": "NoteRepository"
     },
     {
      "text": "?: throw NoteNotFound(id)"
     },
     {
-     "text": "val repo: NoteRepository"
-    },
-    {
      "text": "!!",
-     "why": "NullPointerException вместо понятной ошибки: клиент получит 500, а не «нет заметки»"
+     "why": "безымянный NullPointerException: в логе не видно, какой заметки нет, и его не отличить от любой другой ошибки"
     },
     {
      "text": "?: null",
      "why": "get обещает Note, а выражение даст Note?: не скомпилируется"
     },
     {
-     "text": "private val repo = InMemoryNoteRepository()",
-     "why": "сервис сам создаёт зависимость: DI обойдён, в тесте не подменить фейком"
-    },
-    {
-     "text": "@Controller",
-     "why": "бин создастся, но это метка веб-слоя: он принимает HTTP, а бизнес-логика живёт в @Service"
+     "text": "InMemoryNoteRepository",
+     "why": "зависимость от реализации, а не от интерфейса: перейти на базу — значит править сервис"
     }
    ],
    "hints": [
     "Хранилище — @Repository, логика — @Service.",
-    "find вернёт null, если заметки нет: превратите его в понятную ошибку."
+    "find вернёт null, если заметки нет: превратите его в именованную ошибку."
    ]
   }
  ],
@@ -278,7 +310,7 @@
   "pitfalls": [
    "Создавать зависимость руками внутри сервиса: DI обойдён",
    "Зависеть от реализации вместо интерфейса",
-   "`!!` вместо понятной ошибки: клиент увидит 500"
+   "`!!` вместо именованной ошибки: в логе безымянный NPE, и позже его не превратить в 404"
   ],
   "variations": [
    "Как подменить репозиторий в тесте? (конструктор + фейк или MockK)",

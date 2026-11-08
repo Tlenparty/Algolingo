@@ -135,11 +135,11 @@ class LessonContentTest {
     @Test
     fun be02AcceptsPublicValWithNote() {
         val l = beLesson("be0.2")
-        assertEquals(listOf(1, 2, 4), l.exercises.map { it.holes.size })
-        val holes = l.exercises.flatMap { it.holes }.filter { it.ok.first() == "private val repo: NoteRepository" }
+        assertEquals(listOf(1, 3, 5), l.exercises.map { it.holes.size })
+        val holes = l.exercises.flatMap { it.holes }.filter { it.ok.first() == "private val" }
         assertTrue(holes.isNotEmpty())
         holes.forEach { h ->
-            val a = h.acceptable.single { it.text == "val repo: NoteRepository" }
+            val a = h.acceptable.single { it.text == "val" }
             assertTrue(a.note.isNotBlank())
         }
     }
@@ -153,5 +153,36 @@ class LessonContentTest {
         }
         val controller = l.exercises.last().bank.single { it.text == "@Controller" }
         assertTrue(!controller.why.isNullOrBlank())
+    }
+
+    /** TokenChip is one line of 16sp mono: about 30 chars fit a 360dp phone, beyond that the tail is clipped. */
+    @Test
+    fun everyBeChipFitsPhoneWidth() {
+        catalogIds("be/index.json").forEach { e ->
+            beLesson(e.id).exercises.forEach { ex ->
+                ex.bank.forEach { assertTrue(it.text.length <= 28, "${ex.id}: chip '${it.text}' is ${it.text.length} chars") }
+            }
+        }
+    }
+
+    /** A distractor's own why: what happens if it is used. Per-hole wrongWhy only says "wrong slot". */
+    private fun why(id: String, chip: String): List<String> = beLesson(id).exercises.flatMap { ex ->
+        ex.bank.filter { it.text == chip }.mapNotNull { it.why }
+    }
+
+    @Test
+    fun beWhysStateTrueOutcomes() {
+        // unannotated id → required=false request param → null into a primitive long → 500
+        assertTrue(why("be0.3", "id: Long").let { w -> w.isNotEmpty() && w.all { "500" in it && "400" !in it } })
+        // NoteNotFound without advice is a 500 too: the gain is a clear cause, not a friendlier status
+        assertTrue(why("be0.2", "!!").all { "лог" in it })
+        assertTrue(beLesson("be0.2").solution.pitfalls.none { "клиент увидит 500" in it })
+        // @Controller with an object return resolves a view by request path, not by the returned value
+        assertTrue(why("be0.3", "@Controller").all { "по пути запроса" in it })
+        assertTrue(why("be0.1", "text/html").all { "415" in it })
+        // idempotency = same server state, not the same response
+        val be01 = File(contentDir, "be/be0.1.json").readText()
+        assertTrue("тот же результат" !in be01 && "не меняет результат" !in be01)
+        assertTrue("состояние" in be01)
     }
 }
