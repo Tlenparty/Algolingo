@@ -1,0 +1,246 @@
+{
+ "schema": 1,
+ "id": "be0.3",
+ "level": 0,
+ "title": "Первый контроллер",
+ "statement": "Выстави сервис заметок наружу: GET отдаёт заметку по id, POST создаёт новую и отвечает 201. Наружу уходят DTO, а не внутренние классы.\n🎯 Тренирует: @RestController, @PathVariable, @RequestBody, DTO",
+ "theory": [
+  {
+   "title": "Что есть что",
+   "body": "**Контроллер** — класс, который принимает HTTP-запросы и отдаёт ответы. Логики в нём нет: он зовёт сервис.\n\n**@RestController** — контроллер, у которого результат каждого метода превращается в JSON.\n\n**@RequestMapping** — общий префикс пути для всех методов класса.\n\n**@GetMapping / @PostMapping** — какой метод и путь обрабатывает функция.\n\n**@PathVariable** — взять значение из пути: `/{id}` → `id`.\n\n**@RequestBody** — собрать объект из JSON в теле запроса.\n\n**DTO** (Data Transfer Object) — класс только для передачи данных наружу. Как модель ответа в Retrofit, только на другой стороне.\n\n**Jackson** — библиотека, которая превращает объекты в JSON и обратно; Spring Boot подключает её сам."
+  },
+  {
+   "title": "Откуда что берётся",
+   "signals": [
+    "`/notes/7` → `@PathVariable`",
+    "`/notes?page=2` → `@RequestParam`",
+    "JSON в теле → `@RequestBody`",
+    "`Authorization: …` → `@RequestHeader`"
+   ],
+   "body": "Код ответа по умолчанию 200. Для создания ставят `@ResponseStatus(HttpStatus.CREATED)` или возвращают `ResponseEntity`."
+  },
+  {
+   "title": "Каркас",
+   "skeleton": "@RestController\n@RequestMapping(\"/api/notes\")\nclass NoteController(\n    private val service: NoteService,\n) {\n    @GetMapping(\"/{id}\")\n    fun get(@PathVariable id: Long) = …\n}",
+   "body": "Контроллер тонкий: принять, позвать сервис, превратить результат в DTO."
+  },
+  {
+   "title": "Грабли",
+   "pitfalls": [
+    "`@Controller` вместо `@RestController`: Spring ищет HTML-шаблон, а не отдаёт JSON",
+    "Отдавать наружу внутренний класс (entity): утечёт лишнее поле, и любое изменение схемы ломает клиентов",
+    "Без `@RequestBody` поля объекта не заполнятся из JSON",
+    "Логика в контроллере: её не переиспользовать и тяжело тестировать"
+   ]
+  },
+  {
+   "title": "Спросят на собесе",
+   "body": "**@Controller или @RestController?** @RestController = @Controller + @ResponseBody: ответ сразу JSON.\n\n**@PathVariable или @RequestParam?** Первый берёт из пути `/notes/7`, второй из query `?page=2`.\n\n**Зачем DTO, если есть entity?** Отвязать API от базы: клиент не видит внутренних полей, а схему можно менять.\n\n**Как вернуть 201?** `@ResponseStatus(HttpStatus.CREATED)` на методе или `ResponseEntity.created(uri).body(dto)`."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "be0.3.e1",
+   "segments": [
+    "// Случай 1: GET /api/notes/7 → 200 {\"id\":7,\"title\":\"Купить хлеб\"}\n// Случай 2: POST /api/notes {\"title\":\"Молоко\"} → 201 {\"id\":8,\"title\":\"Молоко\"}\n// ответ наружу: только то, что нужно клиенту\ndata class NoteDto(val id: Long, val title: String)\n\n// тело запроса на создание\ndata class CreateNoteRequest(val title: String)\n\nfun Note.toDto() = NoteDto(id, title)\n\n// контроллер отвечает JSON, все пути начинаются с /api/notes\n",
+    "\n@RequestMapping(\"/api/notes\")\nclass NoteController(private val service: NoteService) {\n    // GET /api/notes/7\n    @GetMapping(\"/{id}\")\n    fun get(@PathVariable id: Long): NoteDto = service.get(id).toDto()\n\n    // POST /api/notes, ответ 201\n    @PostMapping\n    @ResponseStatus(HttpStatus.CREATED)\n    fun create(@RequestBody req: CreateNoteRequest): NoteDto =\n        service.create(req.title).toDto()\n}"
+   ],
+   "holes": [
+    {
+     "ok": [
+      "@RestController"
+     ]
+    }
+   ],
+   "bank": [
+    {
+     "text": "@RestController"
+    },
+    {
+     "text": "@Controller",
+     "why": "@Controller без @ResponseBody вернёт не JSON: Spring станет искать HTML-шаблон по имени из ответа"
+    },
+    {
+     "text": "@Service",
+     "why": "бин будет, но HTTP-запросы на него не придут: эндпоинты регистрирует только контроллер"
+    },
+    {
+     "text": "@Repository",
+     "why": "это слой данных; HTTP принимает контроллер"
+    },
+    {
+     "text": "@Component",
+     "why": "бин будет, но в Spring 6 эндпоинты ищутся только в @Controller-классах: запрос получит 404"
+    }
+   ],
+   "hints": [
+    "Контроллер, который отвечает JSON, а не HTML-страницей."
+   ]
+  },
+  {
+   "id": "be0.3.e2",
+   "segments": [
+    "// Случай 1: GET /api/notes/7 → 200 {\"id\":7,\"title\":\"Купить хлеб\"}\n// Случай 2: POST /api/notes {\"title\":\"Молоко\"} → 201 {\"id\":8,\"title\":\"Молоко\"}\n// ответ наружу: только то, что нужно клиенту\ndata class NoteDto(val id: Long, val title: String)\n\n// тело запроса на создание\ndata class CreateNoteRequest(val title: String)\n\nfun Note.toDto() = NoteDto(id, title)\n\n// контроллер отвечает JSON, все пути начинаются с /api/notes\n",
+    "\n@RequestMapping(\"/api/notes\")\nclass NoteController(private val service: NoteService) {\n    // GET /api/notes/7\n    @GetMapping(\"/{id}\")\n    fun get(",
+    "): NoteDto = service.get(id).toDto()\n\n    // POST /api/notes, ответ 201\n    @PostMapping\n    @ResponseStatus(HttpStatus.CREATED)\n    fun create(@RequestBody req: CreateNoteRequest): NoteDto =\n        service.create(req.title).toDto()\n}"
+   ],
+   "holes": [
+    {
+     "ok": [
+      "@RestController"
+     ],
+     "wrongWhy": {
+      "@PathVariable id: Long": "это параметр метода; здесь аннотация класса-контроллера"
+     }
+    },
+    {
+     "ok": [
+      "@PathVariable id: Long"
+     ],
+     "wrongWhy": {
+      "@RestController": "аннотация класса, а здесь параметр метода"
+     }
+    }
+   ],
+   "bank": [
+    {
+     "text": "@RestController"
+    },
+    {
+     "text": "@PathVariable id: Long"
+    },
+    {
+     "text": "@Controller",
+     "why": "@Controller без @ResponseBody вернёт не JSON: Spring станет искать HTML-шаблон по имени из ответа"
+    },
+    {
+     "text": "@Service",
+     "why": "бин будет, но HTTP-запросы на него не придут: эндпоинты регистрирует только контроллер"
+    },
+    {
+     "text": "@RequestParam id: Long",
+     "why": "ждёт ?id=7 в query, а id лежит в пути /{id}: запрос /api/notes/7 получит 400"
+    },
+    {
+     "text": "id: Long",
+     "why": "без аннотации Spring ищет ?id= в query, а не в пути: 400"
+    },
+    {
+     "text": "@RequestBody id: Long",
+     "why": "у GET нет тела: id лежит в пути /{id}"
+    }
+   ],
+   "hints": [
+    "id — часть пути `/{id}`, а не `?id=`."
+   ]
+  },
+  {
+   "id": "be0.3.e3",
+   "segments": [
+    "// Случай 1: GET /api/notes/7 → 200 {\"id\":7,\"title\":\"Купить хлеб\"}\n// Случай 2: POST /api/notes {\"title\":\"Молоко\"} → 201 {\"id\":8,\"title\":\"Молоко\"}\n// ответ наружу: только то, что нужно клиенту\ndata class NoteDto(val id: Long, val title: String)\n\n// тело запроса на создание\ndata class CreateNoteRequest(val title: String)\n\nfun Note.toDto() = NoteDto(id, title)\n\n// контроллер отвечает JSON, все пути начинаются с /api/notes\n",
+    "\n@RequestMapping(\"/api/notes\")\nclass NoteController(private val service: NoteService) {\n    // GET /api/notes/7\n    @GetMapping(\"/{id}\")\n    fun get(",
+    "): NoteDto = service.get(id).toDto()\n\n    // POST /api/notes, ответ 201\n    @PostMapping\n    ",
+    "\n    fun create(",
+    " req: CreateNoteRequest): NoteDto =\n        service.create(req.title).toDto()\n}"
+   ],
+   "holes": [
+    {
+     "ok": [
+      "@RestController"
+     ],
+     "wrongWhy": {
+      "@PathVariable id: Long": "это параметр метода; здесь аннотация класса-контроллера",
+      "@ResponseStatus(HttpStatus.CREATED)": "статус ставят на метод создания; здесь аннотация класса-контроллера",
+      "@RequestBody": "это аннотация параметра; здесь аннотация класса-контроллера"
+     }
+    },
+    {
+     "ok": [
+      "@PathVariable id: Long"
+     ],
+     "wrongWhy": {
+      "@RestController": "аннотация класса, а здесь параметр метода",
+      "@ResponseStatus(HttpStatus.CREATED)": "это аннотация метода, а здесь параметр",
+      "@RequestBody": "у GET нет тела: id лежит в пути /{id}"
+     }
+    },
+    {
+     "ok": [
+      "@ResponseStatus(HttpStatus.CREATED)"
+     ],
+     "wrongWhy": {
+      "@RestController": "аннотация класса, а здесь статус ответа метода",
+      "@PathVariable id: Long": "это параметр, а здесь аннотация метода",
+      "@RequestBody": "это аннотация параметра, а здесь статус ответа",
+      "@RequestParam": "это аннотация параметра, а здесь статус ответа",
+      "@RequestHeader": "это аннотация параметра, а здесь статус ответа"
+     }
+    },
+    {
+     "ok": [
+      "@RequestBody"
+     ],
+     "wrongWhy": {
+      "@RestController": "аннотация класса, а здесь — откуда взять параметр",
+      "@ResponseStatus(HttpStatus.CREATED)": "это аннотация метода, а здесь — откуда взять параметр",
+      "@ResponseStatus(HttpStatus.OK)": "это аннотация метода, а здесь — откуда взять параметр"
+     }
+    }
+   ],
+   "bank": [
+    {
+     "text": "@RestController"
+    },
+    {
+     "text": "@PathVariable id: Long"
+    },
+    {
+     "text": "@ResponseStatus(HttpStatus.CREATED)"
+    },
+    {
+     "text": "@RequestBody"
+    },
+    {
+     "text": "@Controller",
+     "why": "@Controller без @ResponseBody вернёт не JSON: Spring станет искать HTML-шаблон по имени из ответа"
+    },
+    {
+     "text": "@RequestParam id: Long",
+     "why": "ждёт ?id=7 в query, а id лежит в пути /{id}: запрос /api/notes/7 получит 400"
+    },
+    {
+     "text": "id: Long",
+     "why": "без аннотации Spring ищет ?id= в query, а не в пути: 400"
+    },
+    {
+     "text": "@RequestHeader",
+     "why": "возьмёт значение из заголовка, а JSON лежит в теле: 400"
+    },
+    {
+     "text": "@RequestParam",
+     "why": "это query-параметры ?title=…, а JSON лежит в теле"
+    },
+    {
+     "text": "@ResponseStatus(HttpStatus.OK)",
+     "why": "200 и так по умолчанию; на создание отвечают 201"
+    }
+   ],
+   "hints": [
+    "На создание отвечают 201.",
+    "JSON запроса лежит в теле."
+   ]
+  }
+ ],
+ "solution": {
+  "code": "// Случай 1: GET /api/notes/7 → 200 {\"id\":7,\"title\":\"Купить хлеб\"}\n// Случай 2: POST /api/notes {\"title\":\"Молоко\"} → 201 {\"id\":8,\"title\":\"Молоко\"}\n// ответ наружу: только то, что нужно клиенту\ndata class NoteDto(val id: Long, val title: String)\n\n// тело запроса на создание\ndata class CreateNoteRequest(val title: String)\n\nfun Note.toDto() = NoteDto(id, title)\n\n// контроллер отвечает JSON, все пути начинаются с /api/notes\n@RestController\n@RequestMapping(\"/api/notes\")\nclass NoteController(private val service: NoteService) {\n    // GET /api/notes/7\n    @GetMapping(\"/{id}\")\n    fun get(@PathVariable id: Long): NoteDto = service.get(id).toDto()\n\n    // POST /api/notes, ответ 201\n    @PostMapping\n    @ResponseStatus(HttpStatus.CREATED)\n    fun create(@RequestBody req: CreateNoteRequest): NoteDto =\n        service.create(req.title).toDto()\n}",
+  "pitfalls": [
+   "`@Controller` без `@ResponseBody` — HTML вместо JSON",
+   "`@RequestParam` для части пути — 400 на `/api/notes/7`",
+   "Возвращать `Note` вместо `NoteDto` — внутренние поля уходят клиенту"
+  ],
+  "variations": [
+   "Заметки 99 нет — как вернуть 404 вместо 500? (@ControllerAdvice, следующий блок)",
+   "Пустой title в POST — где проверить? (@Valid и @NotBlank)"
+  ]
+ }
+}

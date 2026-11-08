@@ -143,4 +143,15 @@ class LessonContentTest {
             assertTrue(a.note.isNotBlank())
         }
     }
+
+    @Test
+    fun be03Shape() {
+        val l = beLesson("be0.3")
+        assertEquals(listOf(1, 2, 4), l.exercises.map { it.holes.size })
+        listOf("@RestController", "@PathVariable id: Long", "@ResponseStatus(HttpStatus.CREATED)").forEach {
+            assertTrue(it in l.solution.code, it)
+        }
+        val controller = l.exercises.last().bank.single { it.text == "@Controller" }
+        assertTrue(!controller.why.isNullOrBlank())
+    }
 }
