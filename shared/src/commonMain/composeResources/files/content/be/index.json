@@ -1,4 +1,10 @@
 {
  "schema": 1,
- "lessons": []
+ "lessons": [
+  {
+   "id": "be0.1",
+   "title": "HTTP и REST",
+   "caption": "B0.1 HTTP и REST"
+  }
+ ]
 }

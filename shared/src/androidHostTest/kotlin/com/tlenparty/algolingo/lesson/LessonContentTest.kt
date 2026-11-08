@@ -99,4 +99,36 @@ class LessonContentTest {
         assertEquals(emptySet(), ids.toSet() intersect mainIds.toSet())
         assertTrue(ids.none { File(dir, "lessons/$it.json").exists() })
     }
+
+    private val contentDir = File("src/commonMain/composeResources/files/content")
+
+    private fun catalogIds(rel: String) =
+        Json { ignoreUnknownKeys = true }.decodeFromString<CatalogDto>(File(contentDir, rel).readText()).toDomain().lessons
+
+    private fun beLesson(id: String): Lesson =
+        Json { ignoreUnknownKeys = false }.decodeFromString<LessonDto>(File(contentDir, "be/$id.json").readText()).toDomain()
+
+    @Test
+    fun everyBeLessonIsStrictAndValid() {
+        val entries = catalogIds("be/index.json")
+        val ids = entries.map { it.id }
+        assertTrue(ids.isNotEmpty())
+        assertEquals(ids.size, ids.toSet().size)
+        entries.forEach { assertTrue(!it.caption.isNullOrBlank(), "${it.id}: caption") }
+        ids.forEach { id ->
+            assertTrue(File(contentDir, "be/$id.json").isFile, "missing be/$id.json")
+            assertEquals("files/content/be/$id.json", lessonPath(id, CodeLang.Python))
+            val l = beLesson(id)
+            assertEquals(emptyList(), validate(l), id)
+            assertEquals(id, l.id)
+            val counts = l.exercises.map { it.holes.size }
+            if (l.kind == LessonKind.Code) assertTrue(counts.zipWithNext().all { (a, b) -> b > a }, "$id hole counts $counts")
+            assertTrue(l.theory.any { it.title == "Спросят на собесе" && it.body.isNotBlank() }, "$id: no «Спросят на собесе» card")
+        }
+        val others = (catalogIds("index.json") + catalogIds("sd/index.json")).map { it.id }.toSet()
+        assertEquals(emptySet(), ids.toSet() intersect others)
+        val be01 = beLesson("be0.1")
+        assertEquals(LessonKind.Design, be01.kind)
+        assertEquals(3, be01.exercises.size)
+    }
 }
