@@ -5,11 +5,17 @@ import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.minus
 import kotlinx.datetime.plus
+import kotlinx.coroutines.test.runTest
 import kotlin.test.*
 import com.tlenparty.algolingo.home.domain.HomeModel
 import com.tlenparty.algolingo.home.domain.HomeNode
 import com.tlenparty.algolingo.home.domain.homeModel
+import com.tlenparty.algolingo.progress.data.BE_CATALOG_PATH
+import com.tlenparty.algolingo.progress.data.CATALOG_PATH
+import com.tlenparty.algolingo.progress.data.CatalogRepositoryImpl
+import com.tlenparty.algolingo.progress.data.SD_CATALOG_PATH
 import com.tlenparty.algolingo.progress.data.parseCatalog
+import com.tlenparty.algolingo.progress.domain.Track
 import com.tlenparty.algolingo.progress.domain.Catalog
 import com.tlenparty.algolingo.progress.domain.CatalogEntry
 import com.tlenparty.algolingo.progress.domain.LessonProgress
@@ -181,5 +187,20 @@ class CatalogTest {
         assertEquals(CodeLang.Kotlin, c.routeLang("l1.4", CodeLang.Kotlin))
         // SD tab (no filter) always routes Kotlin (WR-05).
         assertEquals(CodeLang.Kotlin, Catalog(lessons = listOf(CatalogEntry("sd1", "x", langs = py))).routeLang("sd1", null))
+    }
+
+    @Test
+    fun catalogRepoLoadsPathPerTrack() = runTest {
+        val asked = mutableListOf<String>()
+        val repo = CatalogRepositoryImpl { asked += it; Catalog() }
+        Track.entries.forEach { repo.catalog(it); repo.catalog(it) }
+        assertEquals(listOf(CATALOG_PATH, SD_CATALOG_PATH, BE_CATALOG_PATH), asked) // each read once
+    }
+
+    @Test
+    fun backendDueStaysOnItsCatalog() {
+        val prog = Progress(lessons = mapOf("be0.1" to LessonProgress(0, d), "l0.1" to LessonProgress(0, d)))
+        assertEquals(listOf("be0.1"), dueIds(listOf("be0.1", "be0.2"), prog, d))
+        assertEquals(listOf("l0.1"), dueIds(listOf("l0.1"), prog, d))
     }
 }

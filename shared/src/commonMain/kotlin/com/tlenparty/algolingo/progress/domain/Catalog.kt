@@ -6,9 +6,10 @@ import kotlinx.datetime.LocalDate
 /** One tab of Home with its own lesson path. */
 enum class Track {
     Code,
-    SystemDesign;
+    SystemDesign,
+    Backend;
 
-    /** Code follows the selected language; [SystemDesign] has no language filter and always routes Kotlin. */
+    /** Code follows the selected language; the other tracks have no language filter and always route Kotlin. */
     fun langFilter(lang: CodeLang): CodeLang? = if (this == Code) lang else null
 }
 
@@ -20,7 +21,7 @@ data class CatalogEntry(
     /** CodeLang ids this lesson ships in; the generator adds "python" when a py sidecar exists. */
     val langs: List<String> = listOf("kotlin"),
 ) {
-    /** [lang] null = no language filter (SD tab). */
+    /** [lang] null = no language filter (SD and Backend tabs). */
     fun has(lang: CodeLang?) = lang == null || lang.id in langs
 }
 
@@ -52,7 +53,7 @@ fun dueIds(ids: List<String>, p: Progress, today: LocalDate, available: (String)
 
 /**
  * Language a lesson opens in: [lang] if the lesson ships in it, else Kotlin (always shipped).
- * So a Done lesson without the selected language replays in Kotlin, and SD ([lang] null) always routes Kotlin.
+ * So a Done lesson without the selected language replays in Kotlin, and SD/Backend ([lang] null) always route Kotlin.
  */
 fun Catalog.routeLang(id: String, lang: CodeLang?): CodeLang =
     if (lang != null && lessons.any { it.id == id && lang.id in it.langs }) lang else CodeLang.Kotlin
