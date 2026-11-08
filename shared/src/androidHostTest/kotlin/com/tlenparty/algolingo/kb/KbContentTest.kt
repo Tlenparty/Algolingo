@@ -48,10 +48,22 @@ class KbContentTest {
         assertEquals(
             listOf(
                 "Обзор", "Алгоритмы", "Kotlin / Java", "Многопоточность", "Корутины и Flow", "Compose", "Android",
-                "Архитектура", "Performance", "KMP", "System Design", "AI", "Исключения", "Вопросы с собесов", "Общие вопросы",
+                "Архитектура", "Performance", "KMP", "System Design", "AI", "Backend", "Исключения", "Вопросы с собесов", "Общие вопросы",
             ),
             entries.map { it.section }.distinct(),
         )
+    }
+
+    @Test
+    fun backendSectionHasInterviewQuestions() {
+        val be = entries.filter { it.section == "Backend" }
+        assertEquals(listOf("B00 Словарь backend", "B01 HTTP и REST для сервера", "B02 Spring Boot: бины и DI", "B03 Контроллер и DTO"), be.map { it.title })
+        be.forEach {
+            val text = File(dir, it.file).readText()
+            assertTrue("## Спросят на собесе" in text, "${it.title}: no «Спросят на собесе»")
+            assertTrue("> [!tip] Аналогия из Android" in text, "${it.title}: no Android analogy")
+        }
+        assertTrue("[[02 HTTP]]" in File(dir, be[1].file).readText())
     }
 
     @Test

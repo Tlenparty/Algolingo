@@ -1218,6 +1218,30 @@
   "file": "n8a08ae86.md"
  },
  {
+  "id": "n048d4c07",
+  "title": "B00 Словарь backend",
+  "section": "Backend",
+  "file": "n048d4c07.md"
+ },
+ {
+  "id": "nc0decf68",
+  "title": "B01 HTTP и REST для сервера",
+  "section": "Backend",
+  "file": "nc0decf68.md"
+ },
+ {
+  "id": "n0b94d9bb",
+  "title": "B02 Spring Boot: бины и DI",
+  "section": "Backend",
+  "file": "n0b94d9bb.md"
+ },
+ {
+  "id": "n56b9b76d",
+  "title": "B03 Контроллер и DTO",
+  "section": "Backend",
+  "file": "n56b9b76d.md"
+ },
+ {
   "id": "n75bbb185",
   "title": "Иерархия",
   "section": "Исключения",
