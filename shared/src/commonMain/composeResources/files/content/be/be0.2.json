@@ -1,0 +1,288 @@
+{
+ "schema": 1,
+ "id": "be0.2",
+ "level": 0,
+ "title": "Бины и DI",
+ "statement": "Сервис заметок отдаёт заметку по id. Помеченные классы Spring создаёт сам и сам передаёт им зависимости: расставь аннотации и внедри хранилище в сервис.\n🎯 Тренирует: бины, @Service/@Repository, внедрение через конструктор",
+ "theory": [
+  {
+   "title": "Что есть что",
+   "body": "**Spring Boot** — фреймворк для серверов на Kotlin/Java: сам поднимает сервер, читает конфиг и связывает классы.\n\n**Бин** — объект, который создаёт и хранит Spring. Обычно он один на всё приложение (singleton).\n\n**DI** (Dependency Injection, внедрение зависимостей) — класс не создаёт зависимости сам, а получает их снаружи. На Android так работает Hilt.\n\n**@Component** — «сделай из этого класса бин». **@Service** и **@Repository** — тот же @Component с пометкой слоя.\n\n**Контекст** (ApplicationContext) — контейнер со всеми бинами, как граф в Hilt."
+  },
+  {
+   "title": "Когда это DI",
+   "signals": [
+    "Класс нужен многим и живёт всё время работы → бин",
+    "В конструкторе интерфейс → Spring подставит его единственную реализацию",
+    "`new` внутри сервиса → в тесте не подменить, это запах"
+   ],
+   "body": "Слои: `@RestController` → `@Service` → `@Repository`. Каждый знает только соседа снизу и только через конструктор."
+  },
+  {
+   "title": "Каркас",
+   "skeleton": "@Repository\nclass Repo : NoteRepository { … }\n\n@Service\nclass NoteService(\n    private val repo: NoteRepository,\n) { … }",
+   "body": "Аннотация `@Autowired` не нужна: у Kotlin-класса один конструктор, Spring внедряет через него сам."
+  },
+  {
+   "title": "Грабли",
+   "pitfalls": [
+    "Две реализации одного интерфейса → `NoUniqueBeanDefinitionException`: нужен `@Primary` или `@Qualifier`",
+    "A зависит от B, а B от A → цикл, контекст не поднимется",
+    "Бин — singleton: изменяемое поле в нём видят все запросы сразу",
+    "Класс без аннотации не станет бином → `NoSuchBeanDefinitionException`"
+   ]
+  },
+  {
+   "title": "Спросят на собесе",
+   "body": "**Чем @Service отличается от @Component?** Технически ничем: @Service — это @Component с пометкой слоя бизнес-логики.\n\n**Почему внедрение через конструктор?** Можно `val`, зависимости видны в сигнатуре, класс собирается в тесте без Spring.\n\n**Какой scope у бина по умолчанию?** Singleton: один объект на весь контекст.\n\n**Что будет при двух реализациях интерфейса?** Ошибка старта, пока не выбран @Primary или @Qualifier."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "be0.2.e1",
+   "segments": [
+    "// Случай 1: get(7) → Note(7, \"Купить хлеб\")\n// Случай 2: get(99) → NoteNotFound\ndata class Note(val id: Long, val title: String)\n\nclass NoteNotFound(id: Long) : RuntimeException(\"Нет заметки $id\")\n\n// контракт хранилища: сервис знает только его\ninterface NoteRepository {\n    fun find(id: Long): Note?\n}\n\n// бин слоя данных\n@Repository\nclass InMemoryNoteRepository : NoteRepository {\n    private val notes = mapOf(7L to Note(7, \"Купить хлеб\"))\n    override fun find(id: Long): Note? = notes[id]\n}\n\n// бин бизнес-логики\n",
+    "\nclass NoteService(private val repo: NoteRepository) {\n    fun get(id: Long): Note = repo.find(id) ?: throw NoteNotFound(id)\n}"
+   ],
+   "holes": [
+    {
+     "ok": [
+      "@Service"
+     ],
+     "acceptable": [
+      {
+       "text": "@Component",
+       "note": "бин будет тот же; @Service — это @Component с пометкой «тут бизнес-логика», так читают код и собес"
+      }
+     ]
+    }
+   ],
+   "bank": [
+    {
+     "text": "@Service"
+    },
+    {
+     "text": "@Component"
+    },
+    {
+     "text": "@Controller",
+     "why": "бин создастся, но это метка веб-слоя: он принимает HTTP, а бизнес-логика живёт в @Service"
+    },
+    {
+     "text": "@Bean",
+     "why": "@Bean ставят на метод внутри @Configuration; на классе не скомпилируется"
+    },
+    {
+     "text": "@Entity",
+     "why": "@Entity — строка таблицы для JPA, а не бин: Spring не внедрит его в контроллер"
+    }
+   ],
+   "hints": [
+    "Бин бизнес-логики помечают аннотацией над классом."
+   ]
+  },
+  {
+   "id": "be0.2.e2",
+   "segments": [
+    "// Случай 1: get(7) → Note(7, \"Купить хлеб\")\n// Случай 2: get(99) → NoteNotFound\ndata class Note(val id: Long, val title: String)\n\nclass NoteNotFound(id: Long) : RuntimeException(\"Нет заметки $id\")\n\n// контракт хранилища: сервис знает только его\ninterface NoteRepository {\n    fun find(id: Long): Note?\n}\n\n// бин слоя данных\n@Repository\nclass InMemoryNoteRepository : NoteRepository {\n    private val notes = mapOf(7L to Note(7, \"Купить хлеб\"))\n    override fun find(id: Long): Note? = notes[id]\n}\n\n// бин бизнес-логики\n",
+    "\nclass NoteService(",
+    ") {\n    fun get(id: Long): Note = repo.find(id) ?: throw NoteNotFound(id)\n}"
+   ],
+   "holes": [
+    {
+     "ok": [
+      "@Service"
+     ],
+     "acceptable": [
+      {
+       "text": "@Component",
+       "note": "бин будет тот же; @Service — это @Component с пометкой «тут бизнес-логика», так читают код и собес"
+      }
+     ],
+     "wrongWhy": {
+      "private val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина",
+      "val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина"
+     }
+    },
+    {
+     "ok": [
+      "private val repo: NoteRepository"
+     ],
+     "acceptable": [
+      {
+       "text": "val repo: NoteRepository",
+       "note": "работает, но repo станет публичным свойством: контроллер сможет полезть в хранилище в обход сервиса"
+      }
+     ],
+     "wrongWhy": {
+      "@Service": "аннотация ставится над классом, а здесь параметр-зависимость",
+      "@Component": "аннотация ставится над классом, а здесь параметр-зависимость"
+     }
+    }
+   ],
+   "bank": [
+    {
+     "text": "@Service"
+    },
+    {
+     "text": "@Component"
+    },
+    {
+     "text": "private val repo: NoteRepository"
+    },
+    {
+     "text": "val repo: NoteRepository"
+    },
+    {
+     "text": "@Controller",
+     "why": "бин создастся, но это метка веб-слоя: он принимает HTTP, а бизнес-логика живёт в @Service"
+    },
+    {
+     "text": "@Bean",
+     "why": "@Bean ставят на метод внутри @Configuration; на классе не скомпилируется"
+    },
+    {
+     "text": "private val repo = InMemoryNoteRepository()",
+     "why": "сервис сам создаёт зависимость: DI обойдён, в тесте не подменить фейком"
+    },
+    {
+     "text": "@Autowired lateinit var repo: NoteRepository",
+     "why": "lateinit в конструкторе не скомпилируется; field injection пишут в теле класса, и то не советуют: нельзя val, без Spring класс не собрать"
+    },
+    {
+     "text": "private val repo: InMemoryNoteRepository",
+     "why": "зависимость от реализации, а не от интерфейса: перейти на базу — значит править сервис"
+    }
+   ],
+   "hints": [
+    "Зависимость приходит через конструктор: Spring сам передаст подходящий бин.",
+    "Тип параметра — интерфейс, а не реализация."
+   ]
+  },
+  {
+   "id": "be0.2.e3",
+   "segments": [
+    "// Случай 1: get(7) → Note(7, \"Купить хлеб\")\n// Случай 2: get(99) → NoteNotFound\ndata class Note(val id: Long, val title: String)\n\nclass NoteNotFound(id: Long) : RuntimeException(\"Нет заметки $id\")\n\n// контракт хранилища: сервис знает только его\ninterface NoteRepository {\n    fun find(id: Long): Note?\n}\n\n// бин слоя данных\n",
+    "\nclass InMemoryNoteRepository : NoteRepository {\n    private val notes = mapOf(7L to Note(7, \"Купить хлеб\"))\n    override fun find(id: Long): Note? = notes[id]\n}\n\n// бин бизнес-логики\n",
+    "\nclass NoteService(",
+    ") {\n    fun get(id: Long): Note = repo.find(id) ",
+    "\n}"
+   ],
+   "holes": [
+    {
+     "ok": [
+      "@Repository"
+     ],
+     "acceptable": [
+      {
+       "text": "@Component",
+       "note": "бин будет; @Repository точнее: Spring переведёт ошибки базы в DataAccessException"
+      }
+     ],
+     "wrongWhy": {
+      "@Service": "@Service — для бизнес-логики; хранилище помечают @Repository",
+      "private val repo: NoteRepository": "это параметр сервиса; над классом нужна аннотация бина",
+      "?: throw NoteNotFound(id)": "это кусок выражения; над классом нужна аннотация бина"
+     }
+    },
+    {
+     "ok": [
+      "@Service"
+     ],
+     "acceptable": [
+      {
+       "text": "@Component",
+       "note": "бин будет тот же; @Service — это @Component с пометкой «тут бизнес-логика», так читают код и собес"
+      }
+     ],
+     "wrongWhy": {
+      "@Repository": "@Repository — для слоя данных: Spring ещё переводит в нём ошибки базы; сервис — бизнес-логика",
+      "private val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина",
+      "val repo: NoteRepository": "это параметр конструктора; над классом нужна аннотация бина",
+      "?: throw NoteNotFound(id)": "это кусок выражения; над классом нужна аннотация бина"
+     }
+    },
+    {
+     "ok": [
+      "private val repo: NoteRepository"
+     ],
+     "acceptable": [
+      {
+       "text": "val repo: NoteRepository",
+       "note": "работает, но repo станет публичным свойством: контроллер сможет полезть в хранилище в обход сервиса"
+      }
+     ],
+     "wrongWhy": {
+      "@Service": "аннотация ставится над классом, а здесь параметр-зависимость",
+      "@Component": "аннотация ставится над классом, а здесь параметр-зависимость",
+      "@Repository": "аннотация ставится над классом, а здесь параметр-зависимость",
+      "?: throw NoteNotFound(id)": "это кусок выражения, а здесь параметр конструктора"
+     }
+    },
+    {
+     "ok": [
+      "?: throw NoteNotFound(id)"
+     ],
+     "wrongWhy": {
+      "@Repository": "аннотация ставится над классом, а здесь конец выражения",
+      "@Service": "аннотация ставится над классом, а здесь конец выражения",
+      "@Component": "аннотация ставится над классом, а здесь конец выражения",
+      "private val repo: NoteRepository": "это параметр конструктора, а здесь конец выражения"
+     }
+    }
+   ],
+   "bank": [
+    {
+     "text": "@Repository"
+    },
+    {
+     "text": "@Service"
+    },
+    {
+     "text": "@Component"
+    },
+    {
+     "text": "private val repo: NoteRepository"
+    },
+    {
+     "text": "?: throw NoteNotFound(id)"
+    },
+    {
+     "text": "val repo: NoteRepository"
+    },
+    {
+     "text": "!!",
+     "why": "NullPointerException вместо понятной ошибки: клиент получит 500, а не «нет заметки»"
+    },
+    {
+     "text": "?: null",
+     "why": "get обещает Note, а выражение даст Note?: не скомпилируется"
+    },
+    {
+     "text": "private val repo = InMemoryNoteRepository()",
+     "why": "сервис сам создаёт зависимость: DI обойдён, в тесте не подменить фейком"
+    },
+    {
+     "text": "@Controller",
+     "why": "бин создастся, но это метка веб-слоя: он принимает HTTP, а бизнес-логика живёт в @Service"
+    }
+   ],
+   "hints": [
+    "Хранилище — @Repository, логика — @Service.",
+    "find вернёт null, если заметки нет: превратите его в понятную ошибку."
+   ]
+  }
+ ],
+ "solution": {
+  "code": "// Случай 1: get(7) → Note(7, \"Купить хлеб\")\n// Случай 2: get(99) → NoteNotFound\ndata class Note(val id: Long, val title: String)\n\nclass NoteNotFound(id: Long) : RuntimeException(\"Нет заметки $id\")\n\n// контракт хранилища: сервис знает только его\ninterface NoteRepository {\n    fun find(id: Long): Note?\n}\n\n// бин слоя данных\n@Repository\nclass InMemoryNoteRepository : NoteRepository {\n    private val notes = mapOf(7L to Note(7, \"Купить хлеб\"))\n    override fun find(id: Long): Note? = notes[id]\n}\n\n// бин бизнес-логики\n@Service\nclass NoteService(private val repo: NoteRepository) {\n    fun get(id: Long): Note = repo.find(id) ?: throw NoteNotFound(id)\n}",
+  "pitfalls": [
+   "Создавать зависимость руками внутри сервиса: DI обойдён",
+   "Зависеть от реализации вместо интерфейса",
+   "`!!` вместо понятной ошибки: клиент увидит 500"
+  ],
+  "variations": [
+   "Как подменить репозиторий в тесте? (конструктор + фейк или MockK)",
+   "Добавили JpaNoteRepository рядом с InMemory — что сломается и как починить?"
+  ]
+ }
+}

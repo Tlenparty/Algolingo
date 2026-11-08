@@ -5,6 +5,11 @@
    "id": "be0.1",
    "title": "HTTP и REST",
    "caption": "B0.1 HTTP и REST"
+  },
+  {
+   "id": "be0.2",
+   "title": "Бины и DI",
+   "caption": "B0.2 Бины и DI"
   }
  ]
 }

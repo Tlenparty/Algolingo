@@ -131,4 +131,16 @@ class LessonContentTest {
         assertEquals(LessonKind.Design, be01.kind)
         assertEquals(3, be01.exercises.size)
     }
+
+    @Test
+    fun be02AcceptsPublicValWithNote() {
+        val l = beLesson("be0.2")
+        assertEquals(listOf(1, 2, 4), l.exercises.map { it.holes.size })
+        val holes = l.exercises.flatMap { it.holes }.filter { it.ok.first() == "private val repo: NoteRepository" }
+        assertTrue(holes.isNotEmpty())
+        holes.forEach { h ->
+            val a = h.acceptable.single { it.text == "val repo: NoteRepository" }
+            assertTrue(a.note.isNotBlank())
+        }
+    }
 }
