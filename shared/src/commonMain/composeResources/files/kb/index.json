@@ -1194,6 +1194,18 @@
   "file": "ne536ad2b.md"
  },
  {
+  "id": "n606aa3af",
+  "title": "11 Локальная LLM: запуск по шагам",
+  "section": "AI",
+  "file": "n606aa3af.md"
+ },
+ {
+  "id": "n8e45b5b3",
+  "title": "12 Execution loop: агент на длинной дистанции",
+  "section": "AI",
+  "file": "n8e45b5b3.md"
+ },
+ {
   "id": "n75bbb185",
   "title": "Иерархия",
   "section": "Исключения",
