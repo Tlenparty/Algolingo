@@ -4,8 +4,8 @@ milestone: v1.0
 milestone_name: milestone
 status: verifying
 stopped_at: Phase 14 complete
-last_updated: "2026-10-30T13:28:26.545Z"
-last_activity: 2026-10-30
+last_updated: "2026-11-30T14:10:00.000Z"
+last_activity: 2026-11-30
 progress:
   total_phases: 16
   completed_phases: 15
@@ -28,7 +28,7 @@ See: .planning/PROJECT.md (updated 2026-10-21)
 Phase: 14 (Level 2 Easy Lessons) — COMPLETE
 Plan: 4 of 4
 Status: Phase 14 complete (4/4 plans, devices verified: 14-VERIFICATION-DEVICES.md)
-Last activity: 2026-10-31 - Completed quick task 261031-arc: слои и MVI, e2e на устройстве ещё не гонялся
+Last activity: 2026-11-30 - quick 261130-ai1: раздел AI в базе знаний, заметки 01–14
 
 Progress: [██████████] 99%
 
@@ -164,7 +164,7 @@ None yet.
 | 261105-lns | Финальный шаг урока «Собери решение из строк» | 2026-11-05 | [261105-lns](./quick/261105-lns-lines-exercise/) |
 | 261105-n6o | База знаний System Design по методичкам курса (12 заметок + словарь), уроки sd3.1/sd3.2 «Платформа постов» | 2026-11-05 | [261105-n6o](./quick/261105-n6o-system-design-sd3-1-sd3-2/) |
 | 261105-tkl | Clean layers: LessonReducer и ScreenKey в domain, markdown в core/domain | 2026-11-05 | [261105-tkl](./quick/261105-tkl-clean-layers-lessonreducer-domain-job-pr/) |
-| 261130-ai1 | KB, раздел AI: токенизация, эмбеддинги, self-attention | 2026-11-30 | [261130-ai1](./quick/261130-ai1-kb-ai-tokenization-embeddings-attention/) |
+| 261130-ai1 | KB, раздел AI: 14 заметок (токенизация … метрики AI-пайплайна) | 2026-11-30 | [261130-ai1](./quick/261130-ai1-kb-ai-tokenization-embeddings-attention/) |
 | 261031-arc | Слои data/domain/presentation и MVI на всех экранах | 2026-10-31 | [261031-arc](./quick/261031-arc-clean-layers/) |
 
 ## Deferred Items
@@ -175,6 +175,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-10-30T13:28:26.540Z
-Stopped at: Phase 07.1 context gathered
-Resume file: None
+Last session: 2026-11-30T14:10:00.000Z
+Stopped at: KB раздел AI, заметки 01–14 готовы и запушены (df78720); ждём следующий пункт от заказчика
+Resume file: .planning/HANDOFF.json

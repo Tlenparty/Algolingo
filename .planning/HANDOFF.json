@@ -1,37 +1,95 @@
 {
   "version": "1.0",
-  "timestamp": "{
-  "timestamp": "2026-10-30T14:19:49.347Z"
-}",
-  "phase": "10",
-  "phase_name": "Python Content",
-  "phase_dir": ".planning/phases/10-python-content",
-  "plan": 5,
-  "task": 2,
-  "total_tasks": 2,
+  "timestamp": "2026-11-30T14:10:00.000Z",
   "status": "paused",
+  "current_work": "quick 261130-ai1 — раздел «AI» в базе знаний. Пользователь присылает пункты по одному, на каждый — заметка в KB.",
   "completed_tasks": [
-    {"id": 1, "name": "quick 261029-pbe: readable names + // comments in Kotlin lessons l0.1–l1.5 and note 05", "status": "done", "commit": "3467495"},
-    {"id": 2, "name": "fix generator test fixtures after rename (82/82 OK)", "status": "done", "commit": "ef7014a"},
-    {"id": 3, "name": "Phase 14 Level 2 Easy Lessons (l2.1–l2.6 LeetCode 283/26/88/977/392/643, Kotlin+Python) — COMPLETE, customer approved both batches, Android+iOS verified", "status": "done", "commit": "70f6d29"},
-    {"id": 4, "name": "release build with phase 14 installed on customer's OnePlus 15 (3B15CV00B1X00000)", "status": "done"},
-    {"id": 5, "name": "10-05 task 1 + task 2 Android (from earlier session)", "status": "done", "commit": "f09b4db"}
+    {
+      "id": 1,
+      "name": "AI 01–03: токенизация (BPE), эмбеддинги, self-attention",
+      "commit": "0cd47cd"
+    },
+    {
+      "id": 2,
+      "name": "AI 04: генерация — температура, top-k, top-p, токены в настройках API",
+      "commit": "c923a31"
+    },
+    {
+      "id": 3,
+      "name": "AI 05: память и управление контекстом",
+      "commit": "c0d3f0f"
+    },
+    {
+      "id": 4,
+      "name": "AI 06: harness, субагенты, скиллы, команды, хуки; почему не всё промптом",
+      "commit": "f259551"
+    },
+    {
+      "id": 5,
+      "name": "AI 07–08: промпт и техники промптинга (сделала другая сессия, aura-a8)",
+      "commit": "b35ce6c"
+    },
+    {
+      "id": 6,
+      "name": "AI 09–10: MCP + скиллы + CLI; RAG и дообучение (LoRA)",
+      "commit": "e30a59b"
+    },
+    {
+      "id": 7,
+      "name": "AI 11–12: локальная LLM по шагам; execution loop («завод»)",
+      "commit": "f9c6741"
+    },
+    {
+      "id": 8,
+      "name": "AI 13–14: RAG на практике по базе Algolingo; метрики AI-пайплайна (latency/cost/quality/reliability, по слайду)",
+      "commit": "df78720"
+    }
   ],
   "remaining_tasks": [
-    {"id": 6, "name": "Close phase 10: 10-05 task 2 iOS — tools/smoke.sh + live idb run in Python mode (no «Скоро на Python», l0.1 to «Чисто!», restart keeps Python, Kotlin path); fill iOS section of 10-VERIFICATION-DEVICES.md; write 10-05-SUMMARY.md; phase 10 verifier/code review; phase.complete 10", "status": "not_started"},
-    {"id": 7, "name": "Optional: gsd-verifier + code review for phase 14 (skipped at close)", "status": "not_started"},
-    {"id": 8, "name": "Next content (customer to choose): LeetCode Easy levels 0–1 (35, 169, 268, 383, 205, 349, 13) or stack/prefix (20, 1047, 724, 1480); or lessons for old level-2 note sections 2.7–2.13", "status": "not_started"}
+    {
+      "id": 9,
+      "name": "Ждать следующий пункт от пользователя для раздела AI",
+      "status": "not_started"
+    },
+    {
+      "id": 10,
+      "name": "Предложено, не подтверждено: собрать настоящий RAG-скрипт по KB из заметки 13 (нужна Ollama или облачный API эмбеддингов; Ollama пользователь ставит на другой машине)",
+      "status": "not_started"
+    },
+    {
+      "id": 11,
+      "name": "Предложено другой сессией, не подтверждено: упражнения-уроки «собери из облачков» по заметкам 07–08",
+      "status": "not_started"
+    },
+    {
+      "id": 12,
+      "name": "Отклонено пользователем: заметка про Nordic Edge AI Lab (Neuton) — не делать",
+      "status": "skipped"
+    }
   ],
   "blockers": [],
   "human_actions_pending": [
-    {"action": "Customer picks next step: close phase 10 / next LeetCode Easy batch / old level 2", "context": "asked at end of session 2026-10-30", "blocking": true}
+    {
+      "action": "Пользователь пришлёт следующий пункт для раздела AI",
+      "blocking": true
+    }
   ],
   "decisions": [
-    {"decision": "Kotlin code style: readable names (left/right, slow/fast, num, counts), // comment above key lines, line incl. indent ≤ ~36 chars; same comment lines in sidecar and note 05 (G5 norm turns comment lines into empty lines)", "rationale": "customer request 2026-10-29", "phase": "quick"},
-    {"decision": "Note 05 level 2: easy tasks inserted as 2.1–2.6, old 2.2–2.8 renumbered to 2.7–2.13 (vault is source of truth, bundle byte-identical)", "rationale": "customer 2026-10-30", "phase": "14"},
-    {"decision": "Content review in batches of 3 with checkpoint:human-verify; orchestrator clicks lessons on emulator via adb before review", "rationale": "customer asked if executor clicked on device", "phase": "14"}
+    {
+      "decision": "Раздел KB «AI» стоит после «System Design» (порядок зафиксирован в KbContentTest.sectionsInOrder). Заметки «NN Название», id = 'n' + sha1(title)[:8], вставка в kb/index.json после последней AI-записи, json indent=1 + перевод строки в конце",
+      "phase": "quick"
+    },
+    {
+      "decision": "Стиль заметок как у SD: вступление, [!tip] аналогия из Android/Kotlin, разделы с примерами в числах и кодом на Kotlin, [!warning] Грабли, [!question]- вопросы-свёртки, «См. также» с рабочими [[wikilink]]. Широкие таблицы — списками; текстовые схемы в ```text до ~36 символов в строке (экран телефона); Kotlin-код может быть шире — блоки кода скроллятся",
+      "phase": "quick"
+    },
+    {
+      "decision": "Факты, которые не проверены вживую (команды Ollama, учебный код), так и помечать пользователю",
+      "phase": "quick"
+    }
   ],
   "uncommitted_files": [],
-  "next_action": "Ask customer which next step (see human_actions_pending). If phase 10: Xcode 26.2 is installed on this machine; boot iPhone 17 Pro sim, use idb (~/Library/Python/3.9/bin/idb, not in PATH; run 'idb kill' if taps fail with 'Mach port invalid'), finish 10-05 iOS part.",
-  "context_notes": "Reply in Russian. Commits authored by tlenparty, NEVER Co-Authored-By/Claude trailers; commit+push without asking. Verify UI on devices yourself (adb/idb). Do NOT touch OnePlus 3B15CV00B1X00000 except to install customer-requested release builds (release app id com.tlenparty.algolingo; debug is .debug). Emulator emulator-5554 debug app has seeded progress through l2.6. Helper scripts (non-repo): /tmp/algo/play.py, runlesson.py <id> kt|py, ui.sh, tapx.sh, iplay.py (iOS). Long commands: gen_content.py ~2.5 min, test_gen_content.py ~8 min, testAndroidHostTest ~7 min, Android e2e ~22 min. Check exit codes, not output tails. Delete this file after resuming."
+  "next_action": "Спросить/дождаться следующий пункт. Для новой заметки: написать md в shared/src/commonMain/composeResources/files/kb/, добавить в index.json, прогнать ./gradlew :shared:testAndroidHostTest --tests '*KbContentTest*', открыть заметку в debug-приложении на эмуляторе (adb), дописать строку в .planning/quick/261130-ai1-*/261130-ai1-SUMMARY.md, коммит и пуш.",
+  "context_notes": "Отвечать по-русски. Коммиты от tlenparty, без Co-Authored-By/Claude-трейлеров; коммитить и пушить без вопросов. UI проверять самому (adb/idb), не просить ручных проверок. Пакет debug-сборки com.tlenparty.algolingo.debug (без суффикса — старая/релизная сборка). Хелпер тапа по тексту (/tmp/ui.sh) не в репо: uiautomator dump → найти node по text/content-desc → input tap по центру bounds; первый dump после старта приложения бывает пустым — подождать. На новой машине память Claude (~/.claude/projects/...) не переносится — эти правила здесь. Предыдущий handoff (2026-10-30, фаза 10 iOS и выбор следующего контента LeetCode) — ниже в previous_handoff, актуальность проверить по git log.",
+  "previous_handoff_raw": "{\n  \"version\": \"1.0\",\n  \"timestamp\": \"{\n  \"timestamp\": \"2026-10-30T14:19:49.347Z\"\n}\",\n  \"phase\": \"10\",\n  \"phase_name\": \"Python Content\",\n  \"phase_dir\": \".planning/phases/10-python-content\",\n  \"plan\": 5,\n  \"task\": 2,\n  \"total_tasks\": 2,\n  \"status\": \"paused\",\n  \"completed_tasks\": [\n    {\"id\": 1, \"name\": \"quick 261029-pbe: readable names + // comments in Kotlin lessons l0.1–l1.5 and note 05\", \"status\": \"done\", \"commit\": \"3467495\"},\n    {\"id\": 2, \"name\": \"fix generator test fixtures after rename (82/82 OK)\", \"status\": \"done\", \"commit\": \"ef7014a\"},\n    {\"id\": 3, \"name\": \"Phase 14 Level 2 Easy Lessons (l2.1–l2.6 LeetCode 283/26/88/977/392/643, Kotlin+Python) — COMPLETE, customer approved both batches, Android+iOS verified\", \"status\": \"done\", \"commit\": \"70f6d29\"},\n    {\"id\": 4, \"name\": \"release build with phase 14 installed on customer's OnePlus 15 (3B15CV00B1X00000)\", \"status\": \"done\"},\n    {\"id\": 5, \"name\": \"10-05 task 1 + task 2 Android (from earlier session)\", \"status\": \"done\", \"commit\": \"f09b4db\"}\n  ],\n  \"remaining_tasks\": [\n    {\"id\": 6, \"name\": \"Close phase 10: 10-05 task 2 iOS — tools/smoke.sh + live idb run in Python mode (no «Скоро на Python», l0.1 to «Чисто!», restart keeps Python, Kotlin path); fill iOS section of 10-VERIFICATION-DEVICES.md; write 10-05-SUMMARY.md; phase 10 verifier/code review; phase.complete 10\", \"status\": \"not_started\"},\n    {\"id\": 7, \"name\": \"Optional: gsd-verifier + code review for phase 14 (skipped at close)\", \"status\": \"not_started\"},\n    {\"id\": 8, \"name\": \"Next content (customer to choose): LeetCode Easy levels 0–1 (35, 169, 268, 383, 205, 349, 13) or stack/prefix (20, 1047, 724, 1480); or lessons for old level-2 note sections 2.7–2.13\", \"status\": \"not_started\"}\n  ],\n  \"blockers\": [],\n  \"human_actions_pending\": [\n    {\"action\": \"Customer picks next step: close phase 10 / next LeetCode Easy batch / old level 2\", \"context\": \"asked at end of session 2026-10-30\", \"blocking\": true}\n  ],\n  \"decisions\": [\n    {\"decision\": \"Kotlin code style: readable names (left/right, slow/fast, num, counts), // comment above key lines, line incl. indent ≤ ~36 chars; same comment lines in sidecar and note 05 (G5 norm turns comment lines into empty lines)\", \"rationale\": \"customer request 2026-10-29\", \"phase\": \"quick\"},\n    {\"decision\": \"Note 05 level 2: easy tasks inserted as 2.1–2.6, old 2.2–2.8 renumbered to 2.7–2.13 (vault is source of truth, bundle byte-identical)\", \"rationale\": \"customer 2026-10-30\", \"phase\": \"14\"},\n    {\"decision\": \"Content review in batches of 3 with checkpoint:human-verify; orchestrator clicks lessons on emulator via adb before review\", \"rationale\": \"customer asked if executor clicked on device\", \"phase\": \"14\"}\n  ],\n  \"uncommitted_files\": [],\n  \"next_action\": \"Ask customer which next step (see human_actions_pending). If phase 10: Xcode 26.2 is installed on this machine; boot iPhone 17 Pro sim, use idb (~/Library/Python/3.9/bin/idb, not in PATH; run 'idb kill' if taps fail with 'Mach port invalid'), finish 10-05 iOS part.\",\n  \"context_notes\": \"Reply in Russian. Commits authored by tlenparty, NEVER Co-Authored-By/Claude trailers; commit+push without asking. Verify UI on devices yourself (adb/idb). Do NOT touch OnePlus 3B15CV00B1X00000 except to install customer-requested release builds (release app id com.tlenparty.algolingo; debug is .debug). Emulator emulator-5554 debug app has seeded progress through l2.6. Helper scripts (non-repo): /tmp/algo/play.py, runlesson.py <id> kt|py, ui.sh, tapx.sh, iplay.py (iOS). Long commands: gen_content.py ~2.5 min, test_gen_content.py ~8 min, testAndroidHostTest ~7 min, Android e2e ~22 min. Check exit codes, not output tails. Delete this file after resuming.\"\n}\n"
 }
