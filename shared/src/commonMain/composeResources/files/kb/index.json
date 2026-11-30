@@ -1182,6 +1182,18 @@
   "file": "n04ab9885.md"
  },
  {
+  "id": "n8d7adc04",
+  "title": "09 MCP, скиллы и CLI: как дать агенту инструменты",
+  "section": "AI",
+  "file": "n8d7adc04.md"
+ },
+ {
+  "id": "ne536ad2b",
+  "title": "10 RAG и дообучение: как дать модели знания",
+  "section": "AI",
+  "file": "ne536ad2b.md"
+ },
+ {
   "id": "n75bbb185",
   "title": "Иерархия",
   "section": "Исключения",
