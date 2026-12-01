@@ -1218,6 +1218,24 @@
   "file": "n8a08ae86.md"
  },
  {
+  "id": "neffd3014",
+  "title": "15 Tool use: как модель вызывает функции через API",
+  "section": "AI",
+  "file": "neffd3014.md"
+ },
+ {
+  "id": "nad2c30c7",
+  "title": "16 Workflow или агент: паттерны построения",
+  "section": "AI",
+  "file": "nad2c30c7.md"
+ },
+ {
+  "id": "n17b48b01",
+  "title": "17 Prompt injection и OWASP LLM Top 10",
+  "section": "AI",
+  "file": "n17b48b01.md"
+ },
+ {
   "id": "n048d4c07",
   "title": "B00 Словарь backend",
   "section": "Backend",

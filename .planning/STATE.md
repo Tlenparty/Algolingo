@@ -165,6 +165,7 @@ None yet.
 | 261105-n6o | База знаний System Design по методичкам курса (12 заметок + словарь), уроки sd3.1/sd3.2 «Платформа постов» | 2026-11-05 | [261105-n6o](./quick/261105-n6o-system-design-sd3-1-sd3-2/) |
 | 261105-tkl | Clean layers: LessonReducer и ScreenKey в domain, markdown в core/domain | 2026-11-05 | [261105-tkl](./quick/261105-tkl-clean-layers-lessonreducer-domain-job-pr/) |
 | 261130-ai1 | KB, раздел AI: 14 заметок (токенизация … метрики AI-пайплайна) | 2026-11-30 | [261130-ai1](./quick/261130-ai1-kb-ai-tokenization-embeddings-attention/) |
+| 261201-h9x | KB, раздел AI: 15 Tool use, 16 Workflow или агент, 17 Prompt injection и OWASP LLM Top 10 | 2026-12-01 | [261201-h9x](./quick/261201-h9x-kb-ai-prompt-injection-workflow-vs-agent/) |
 | 261031-arc | Слои data/domain/presentation и MVI на всех экранах | 2026-10-31 | [261031-arc](./quick/261031-arc-clean-layers/) |
 | fast | Спека Backend из ветки ccr-… → бэклог тем `docs/superpowers/specs/backend-ideas-bk.md`, ветка удалена | 2026-11-30 | — |
 
