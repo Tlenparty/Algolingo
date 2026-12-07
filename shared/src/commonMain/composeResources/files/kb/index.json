@@ -3,1608 +3,1608 @@
   "id": "n9528f2e8",
   "title": "Подготовка к собеседованию",
   "section": "Обзор",
-  "file": "n9528f2e8.md"
+  "file": "Обзор/Подготовка к собеседованию.md"
  },
  {
   "id": "nae2e1e77",
   "title": "СОДЕРЖАНИЕ",
   "section": "Обзор",
-  "file": "nae2e1e77.md"
+  "file": "Обзор/СОДЕРЖАНИЕ.md"
  },
  {
   "id": "n08afb307",
   "title": "00 Компас алгоритмов",
   "section": "Алгоритмы",
-  "file": "n08afb307.md"
+  "file": "Алгоритмы/00 Компас алгоритмов.md"
  },
  {
   "id": "nb2db8dca",
   "title": "01 Ключи и сигналы",
   "section": "Алгоритмы",
-  "file": "nb2db8dca.md"
+  "file": "Алгоритмы/01 Ключи и сигналы.md"
  },
  {
   "id": "n9e62f72d",
   "title": "02 Шаблон решения",
   "section": "Алгоритмы",
-  "file": "n9e62f72d.md"
+  "file": "Алгоритмы/02 Шаблон решения.md"
  },
  {
   "id": "n87d0fd88",
   "title": "03 Тренажёр задач",
   "section": "Алгоритмы",
-  "file": "n87d0fd88.md"
+  "file": "Алгоритмы/03 Тренажёр задач.md"
  },
  {
   "id": "n3cf4f903",
   "title": "04 Маркеры + Заготовки",
   "section": "Алгоритмы",
-  "file": "n3cf4f903.md"
+  "file": "Алгоритмы/04 Маркеры + Заготовки.md"
  },
  {
   "id": "n07ed966c",
   "title": "05 Тренажёр решений",
   "section": "Алгоритмы",
-  "file": "n07ed966c.md"
+  "file": "Алгоритмы/05 Тренажёр решений.md"
  },
  {
   "id": "n17006052",
   "title": "06 Движок «маркеры и дырки»",
   "section": "Алгоритмы",
-  "file": "n17006052.md"
+  "file": "Алгоритмы/06 Движок маркеры и дырки.md"
  },
  {
   "id": "n4e5e7ef4",
   "title": "BIG O",
   "section": "Алгоритмы",
-  "file": "n4e5e7ef4.md"
+  "file": "Алгоритмы/BIG O.md"
  },
  {
   "id": "n0875a2bf",
   "title": "LRU Cache",
   "section": "Алгоритмы",
-  "file": "n0875a2bf.md"
+  "file": "Алгоритмы/LRU Cache.md"
  },
  {
   "id": "nde479513",
   "title": "Алгоритмические сложности",
   "section": "Алгоритмы",
-  "file": "nde479513.md"
+  "file": "Алгоритмы/Алгоритмические сложности.md"
  },
  {
   "id": "n054ccc1e",
   "title": "Алгоритмы Avito",
   "section": "Алгоритмы",
-  "file": "n054ccc1e.md"
+  "file": "Алгоритмы/Алгоритмы Avito.md"
  },
  {
   "id": "n3aa07ae9",
   "title": "Алгоритмы Glovo",
   "section": "Алгоритмы",
-  "file": "n3aa07ae9.md"
+  "file": "Алгоритмы/Алгоритмы Glovo.md"
  },
  {
   "id": "n056e6b1c",
   "title": "Бинарный поиск",
   "section": "Алгоритмы",
-  "file": "n056e6b1c.md"
+  "file": "Алгоритмы/Бинарный поиск.md"
  },
  {
   "id": "ned5215b7",
   "title": "Бублесорт",
   "section": "Алгоритмы",
-  "file": "ned5215b7.md"
+  "file": "Алгоритмы/Бублесорт.md"
  },
  {
   "id": "n6f3f2844",
   "title": "Динамическое программирование",
   "section": "Алгоритмы",
-  "file": "n6f3f2844.md"
+  "file": "Алгоритмы/Динамическое программирование.md"
  },
  {
   "id": "n3f836927",
   "title": "Если слово палиндром",
   "section": "Алгоритмы",
-  "file": "n3f836927.md"
+  "file": "Алгоритмы/Если слово палиндром.md"
  },
  {
   "id": "n3f4be5ed",
   "title": "Задача на 2 указателя",
   "section": "Алгоритмы",
-  "file": "n3f4be5ed.md"
+  "file": "Алгоритмы/Задача на 2 указателя.md"
  },
  {
   "id": "n87785994",
   "title": "Задача на stack и map",
   "section": "Алгоритмы",
-  "file": "n87785994.md"
+  "file": "Алгоритмы/Задача на stack и map.md"
  },
  {
   "id": "ne8e12a31",
   "title": "Задача на поиск в ширину",
   "section": "Алгоритмы",
-  "file": "ne8e12a31.md"
+  "file": "Алгоритмы/Задача на поиск в ширину.md"
  },
  {
   "id": "n9e814012",
   "title": "Задача от Яндекс со станциями",
   "section": "Алгоритмы",
-  "file": "n9e814012.md"
+  "file": "Алгоритмы/Задача от Яндекс со станциями.md"
  },
  {
   "id": "nef21c1e1",
   "title": "Задачи с Avito",
   "section": "Алгоритмы",
-  "file": "nef21c1e1.md"
+  "file": "Алгоритмы/Задачи с Avito.md"
  },
  {
   "id": "nd0ce2057",
   "title": "Поиск в глубину (DFS)",
   "section": "Алгоритмы",
-  "file": "nd0ce2057.md"
+  "file": "Алгоритмы/Поиск в глубину (DFS).md"
  },
  {
   "id": "n20407d85",
   "title": "Проверка является ли слово анаграммой",
   "section": "Алгоритмы",
-  "file": "n20407d85.md"
+  "file": "Алгоритмы/Проверка является ли слово анаграммой.md"
  },
  {
   "id": "nb92feff2",
   "title": "Abstract class vs Interface,  Полиморфизм",
   "section": "Kotlin / Java",
-  "file": "nb92feff2.md"
+  "file": "Kotlin - Java/Abstract class vs Interface, Полиморфизм.md"
  },
  {
   "id": "n369d38c3",
   "title": "Any,Nothing,Unit",
   "section": "Kotlin / Java",
-  "file": "n369d38c3.md"
+  "file": "Kotlin - Java/Any,Nothing,Unit.md"
  },
  {
   "id": "n036dce66",
   "title": "Backing Field в Kotlin",
   "section": "Kotlin / Java",
-  "file": "n036dce66.md"
+  "file": "Kotlin - Java/Backing Field в Kotlin.md"
  },
  {
   "id": "n907830cd",
   "title": "Data class",
   "section": "Kotlin / Java",
-  "file": "n907830cd.md"
+  "file": "Kotlin - Java/Data class.md"
  },
  {
   "id": "n4a1d41fe",
   "title": "EQUALS, HASHCODE",
   "section": "Kotlin / Java",
-  "file": "n4a1d41fe.md"
+  "file": "Kotlin - Java/EQUALS, HASHCODE.md"
  },
  {
   "id": "ne5d2873e",
   "title": "Extension функции",
   "section": "Kotlin / Java",
-  "file": "ne5d2873e.md"
+  "file": "Kotlin - Java/Extension функции.md"
  },
  {
   "id": "nb8baa876",
   "title": "GC, Виды ссылок, GC roots",
   "section": "Kotlin / Java",
-  "file": "nb8baa876.md"
+  "file": "Kotlin - Java/GC, Виды ссылок, GC roots.md"
  },
  {
   "id": "nff7613e5",
   "title": "Generic",
   "section": "Kotlin / Java",
-  "file": "nff7613e5.md"
+  "file": "Kotlin - Java/Generic.md"
  },
  {
   "id": "n676678f5",
   "title": "HashMap vs HashSet",
   "section": "Kotlin / Java",
-  "file": "n676678f5.md"
+  "file": "Kotlin - Java/HashMap vs HashSet.md"
  },
  {
   "id": "n4405aa91",
   "title": "Heap & Stack",
   "section": "Kotlin / Java",
-  "file": "n4405aa91.md"
+  "file": "Kotlin - Java/Heap & Stack.md"
  },
  {
   "id": "nb505c154",
   "title": "Inline class, value class, typealias, infix",
   "section": "Kotlin / Java",
-  "file": "nb505c154.md"
+  "file": "Kotlin - Java/Inline class, value class, typealias, infix.md"
  },
  {
   "id": "nd19c0a7f",
   "title": "Inline, Noinline, cross inline, reified",
   "section": "Kotlin / Java",
-  "file": "nd19c0a7f.md"
+  "file": "Kotlin - Java/Inline, Noinline, cross inline, reified.md"
  },
  {
   "id": "na66695f8",
   "title": "let, apply,  with, run, also",
   "section": "Kotlin / Java",
-  "file": "na66695f8.md"
+  "file": "Kotlin - Java/let, apply, with, run, also.md"
  },
  {
   "id": "nc923eb47",
   "title": "Nested class vs inner class",
   "section": "Kotlin / Java",
-  "file": "nc923eb47.md"
+  "file": "Kotlin - Java/Nested class vs inner class.md"
  },
  {
   "id": "n2883f191",
   "title": "Object",
   "section": "Kotlin / Java",
-  "file": "n2883f191.md"
+  "file": "Kotlin - Java/Object.md"
  },
  {
   "id": "n3fd959a7",
   "title": "object и companion object",
   "section": "Kotlin / Java",
-  "file": "n3fd959a7.md"
+  "file": "Kotlin - Java/object и companion object.md"
  },
  {
   "id": "n40e7d04b",
   "title": "Reference function",
   "section": "Kotlin / Java",
-  "file": "n40e7d04b.md"
+  "file": "Kotlin - Java/Reference function.md"
  },
  {
   "id": "n36c6ca7e",
   "title": "Sealed class vs enum",
   "section": "Kotlin / Java",
-  "file": "n36c6ca7e.md"
+  "file": "Kotlin - Java/Sealed class vs enum.md"
  },
  {
   "id": "n9b37e8fd",
   "title": "Spread operator и vararg",
   "section": "Kotlin / Java",
-  "file": "n9b37e8fd.md"
+  "file": "Kotlin - Java/Spread operator и vararg.md"
  },
  {
   "id": "n1d002151",
   "title": "Stream vs Collection vs Sequence",
   "section": "Kotlin / Java",
-  "file": "n1d002151.md"
+  "file": "Kotlin - Java/Stream vs Collection vs Sequence.md"
  },
  {
   "id": "n3df63b7a",
   "title": "String",
   "section": "Kotlin / Java",
-  "file": "n3df63b7a.md"
+  "file": "Kotlin - Java/String.md"
  },
  {
   "id": "n7ac7479b",
   "title": "Аллокация в jvm",
   "section": "Kotlin / Java",
-  "file": "n7ac7479b.md"
+  "file": "Kotlin - Java/Аллокация в jvm.md"
  },
  {
   "id": "n10727b44",
   "title": "Вторичный конструктор",
   "section": "Kotlin / Java",
-  "file": "n10727b44.md"
+  "file": "Kotlin - Java/Вторичный конструктор.md"
  },
  {
   "id": "nd499eda1",
   "title": "Делегаты.  Lateinit and Lazy",
   "section": "Kotlin / Java",
-  "file": "nd499eda1.md"
+  "file": "Kotlin - Java/Делегаты. Lateinit and Lazy.md"
  },
  {
   "id": "n203cdd67",
   "title": "Композиция vs наследование",
   "section": "Kotlin / Java",
-  "file": "n203cdd67.md"
+  "file": "Kotlin - Java/Композиция vs наследование.md"
  },
  {
   "id": "n83b0e17d",
   "title": "Кто поддерживает деструктуризацию в Kotlin ?",
   "section": "Kotlin / Java",
-  "file": "n83b0e17d.md"
+  "file": "Kotlin - Java/Кто поддерживает деструктуризацию в Kotlin.md"
  },
  {
   "id": "n2afe6888",
   "title": "Лямбда",
   "section": "Kotlin / Java",
-  "file": "n2afe6888.md"
+  "file": "Kotlin - Java/Лямбда.md"
  },
  {
   "id": "nd88753e2",
   "title": "Модификаторы доступа и их видимость",
   "section": "Kotlin / Java",
-  "file": "nd88753e2.md"
+  "file": "Kotlin - Java/Модификаторы доступа и их видимость.md"
  },
  {
   "id": "n03f60391",
   "title": "ООП",
   "section": "Kotlin / Java",
-  "file": "n03f60391.md"
+  "file": "Kotlin - Java/ООП.md"
  },
  {
   "id": "n9d2f5b3d",
   "title": "Побитовое сравнение",
   "section": "Kotlin / Java",
-  "file": "n9d2f5b3d.md"
+  "file": "Kotlin - Java/Побитовое сравнение.md"
  },
  {
   "id": "nb38b0211",
   "title": "Структуры данных",
   "section": "Kotlin / Java",
-  "file": "nb38b0211.md"
+  "file": "Kotlin - Java/Структуры данных.md"
  },
  {
   "id": "nd5e0d396",
   "title": "Типы данных, отличие const val от val, есть ли в Котлин примитивы",
   "section": "Kotlin / Java",
-  "file": "nd5e0d396.md"
+  "file": "Kotlin - Java/Типы данных, отличие const val от val, есть ли в Котлин примитивы.md"
  },
  {
   "id": "n74c6a405",
   "title": "Функциональные типы в Kotlin",
   "section": "Kotlin / Java",
-  "file": "n74c6a405.md"
+  "file": "Kotlin - Java/Функциональные типы в Kotlin.md"
  },
  {
   "id": "ne2ae98b2",
   "title": "BackPressure в Flow что это и как решается",
   "section": "Многопоточность",
-  "file": "ne2ae98b2.md"
+  "file": "Многопоточность/BackPressure в Flow что это и как решается.md"
  },
  {
   "id": "n0b55e9ef",
   "title": "Handler и Looper",
   "section": "Многопоточность",
-  "file": "n0b55e9ef.md"
+  "file": "Многопоточность/Handler и Looper.md"
  },
  {
   "id": "na04f7d9d",
   "title": "Happens before",
   "section": "Многопоточность",
-  "file": "na04f7d9d.md"
+  "file": "Многопоточность/Happens before.md"
  },
  {
   "id": "n9bdaf187",
   "title": "ReentrantLock, Semaphore и CyclicBarrier",
   "section": "Многопоточность",
-  "file": "n9bdaf187.md"
+  "file": "Многопоточность/ReentrantLock, Semaphore и CyclicBarrier.md"
  },
  {
   "id": "ne98f7a3e",
   "title": "SharedFlow vs Flow vs StateFlow",
   "section": "Многопоточность",
-  "file": "ne98f7a3e.md"
+  "file": "Многопоточность/SharedFlow vs Flow vs StateFlow.md"
  },
  {
   "id": "n3de6fdb9",
   "title": "Structured Concurrency",
   "section": "Многопоточность",
-  "file": "n3de6fdb9.md"
+  "file": "Многопоточность/Structured Concurrency.md"
  },
  {
   "id": "nc3bc4dbe",
   "title": "Volatile & Synchronized, Atomic",
   "section": "Многопоточность",
-  "file": "nc3bc4dbe.md"
+  "file": "Многопоточность/Volatile & Synchronized, Atomic.md"
  },
  {
   "id": "n32fc522d",
   "title": "Как работает CountDownLatch",
   "section": "Многопоточность",
-  "file": "n32fc522d.md"
+  "file": "Многопоточность/Как работает CountDownLatch.md"
  },
  {
   "id": "nb50efe22",
   "title": "Правила семантики в jvm",
   "section": "Многопоточность",
-  "file": "nb50efe22.md"
+  "file": "Многопоточность/Правила семантики в jvm.md"
  },
  {
   "id": "ndf3bba4e",
   "title": "Процессы и потоки",
   "section": "Многопоточность",
-  "file": "ndf3bba4e.md"
+  "file": "Многопоточность/Процессы и потоки.md"
  },
  {
   "id": "n031fd268",
   "title": "Синхронные и асинхронные операции",
   "section": "Многопоточность",
-  "file": "n031fd268.md"
+  "file": "Многопоточность/Синхронные и асинхронные операции.md"
  },
  {
   "id": "n03869711",
   "title": "Coroutines",
   "section": "Корутины и Flow",
-  "file": "n03869711.md"
+  "file": "Корутины и Flow/Coroutines.md"
  },
  {
   "id": "n416d366a",
   "title": "Coroutines + callback",
   "section": "Корутины и Flow",
-  "file": "n416d366a.md"
+  "file": "Корутины и Flow/Coroutines + callback.md"
  },
  {
   "id": "n03bec8eb",
   "title": "Coroutines. Вопрос ответ",
   "section": "Корутины и Flow",
-  "file": "n03bec8eb.md"
+  "file": "Корутины и Flow/Coroutines. Вопрос ответ.md"
  },
  {
   "id": "nb992b245",
   "title": "FLOW",
   "section": "Корутины и Flow",
-  "file": "nb992b245.md"
+  "file": "Корутины и Flow/FLOW.md"
  },
  {
   "id": "n24f548fd",
   "title": "Задачи на корутины",
   "section": "Корутины и Flow",
-  "file": "n24f548fd.md"
+  "file": "Корутины и Flow/Задачи на корутины.md"
  },
  {
   "id": "n9d9710c7",
   "title": "Обработка ошибок в корутинах",
   "section": "Корутины и Flow",
-  "file": "n9d9710c7.md"
+  "file": "Корутины и Flow/Обработка ошибок в корутинах.md"
  },
  {
   "id": "n47da6f08",
   "title": "Compose",
   "section": "Compose",
-  "file": "n47da6f08.md"
+  "file": "Compose/Compose.md"
  },
  {
   "id": "n9c9ce819",
   "title": "Compose. Composer and Snapshot",
   "section": "Compose",
-  "file": "n9c9ce819.md"
+  "file": "Compose/Compose. Composer and Snapshot.md"
  },
  {
   "id": "ndfd8d7b7",
   "title": "Compose. Composition Local",
   "section": "Compose",
-  "file": "ndfd8d7b7.md"
+  "file": "Compose/Compose. Composition Local.md"
  },
  {
   "id": "n5b23d6d8",
   "title": "Compose. Effect Handlers",
   "section": "Compose",
-  "file": "n5b23d6d8.md"
+  "file": "Compose/Compose. Effect Handlers.md"
  },
  {
   "id": "n73080ae0",
   "title": "Compose. Recomposition",
   "section": "Compose",
-  "file": "n73080ae0.md"
+  "file": "Compose/Compose. Recomposition.md"
  },
  {
   "id": "n7e1782fc",
   "title": "Compose. Remember",
   "section": "Compose",
-  "file": "n7e1782fc.md"
+  "file": "Compose/Compose. Remember.md"
  },
  {
   "id": "nad7b2f0f",
   "title": "Compose. Slot api",
   "section": "Compose",
-  "file": "nad7b2f0f.md"
+  "file": "Compose/Compose. Slot api.md"
  },
  {
   "id": "n2ce4cad5",
   "title": "Compose. Slot table",
   "section": "Compose",
-  "file": "n2ce4cad5.md"
+  "file": "Compose/Compose. Slot table.md"
  },
  {
   "id": "n067b0af8",
   "title": "Compose. Snapshot",
   "section": "Compose",
-  "file": "n067b0af8.md"
+  "file": "Compose/Compose. Snapshot.md"
  },
  {
   "id": "n2d08f147",
   "title": "Compose. Snapshot 1",
   "section": "Compose",
-  "file": "n2d08f147.md"
+  "file": "Compose/Compose. Snapshot 1.md"
  },
  {
   "id": "n7b48381d",
   "title": "Compose. SubcomposeLayout",
   "section": "Compose",
-  "file": "n7b48381d.md"
+  "file": "Compose/Compose. SubcomposeLayout.md"
  },
  {
   "id": "n92182f50",
   "title": "Compose. Анимации",
   "section": "Compose",
-  "file": "n92182f50.md"
+  "file": "Compose/Compose. Анимации.md"
  },
  {
   "id": "nc68cfcc4",
   "title": "Compose. Оптимизация",
   "section": "Compose",
-  "file": "nc68cfcc4.md"
+  "file": "Compose/Compose. Оптимизация.md"
  },
  {
   "id": "nc98460ac",
   "title": "Compose. Стабильность",
   "section": "Compose",
-  "file": "nc98460ac.md"
+  "file": "Compose/Compose. Стабильность.md"
  },
  {
   "id": "nbfe8b8d1",
   "title": "KPI",
   "section": "Compose",
-  "file": "nbfe8b8d1.md"
+  "file": "Compose/KPI.md"
  },
  {
   "id": "ne06dffb1",
   "title": "Activity и Fragment",
   "section": "Android",
-  "file": "ne06dffb1.md"
+  "file": "Android/Activity и Fragment.md"
  },
  {
   "id": "n6a9e0c47",
   "title": "Activity, Service,  Broadcast Receiver,  Content Provider",
   "section": "Android",
-  "file": "n6a9e0c47.md"
+  "file": "Android/Activity, Service, Broadcast Receiver, Content Provider.md"
  },
  {
   "id": "n1928f95c",
   "title": "Android",
   "section": "Android",
-  "file": "n1928f95c.md"
+  "file": "Android/Android.md"
  },
  {
   "id": "n69112222",
   "title": "AndroidViewModel vs ViewModel",
   "section": "Android",
-  "file": "n69112222.md"
+  "file": "Android/AndroidViewModel vs ViewModel.md"
  },
  {
   "id": "n42803b40",
   "title": "BuildType, BuildFlavour, BuildVariant",
   "section": "Android",
-  "file": "n42803b40.md"
+  "file": "Android/BuildType, BuildFlavour, BuildVariant.md"
  },
  {
   "id": "n51667991",
   "title": "Choreographer, SurfaceFlinger",
   "section": "Android",
-  "file": "n51667991.md"
+  "file": "Android/Choreographer, SurfaceFlinger.md"
  },
  {
   "id": "n741d840f",
   "title": "Coil",
   "section": "Android",
-  "file": "n741d840f.md"
+  "file": "Android/Coil.md"
  },
  {
   "id": "ncc11b3a2",
   "title": "Context",
   "section": "Android",
-  "file": "ncc11b3a2.md"
+  "file": "Android/Context.md"
  },
  {
   "id": "n6ab02168",
   "title": "Custom view",
   "section": "Android",
-  "file": "n6ab02168.md"
+  "file": "Android/Custom view.md"
  },
  {
   "id": "n7bf164cc",
   "title": "Dagger 2",
   "section": "Android",
-  "file": "n7bf164cc.md"
+  "file": "Android/Dagger 2.md"
  },
  {
   "id": "n542c10f8",
   "title": "DataStore",
   "section": "Android",
-  "file": "n542c10f8.md"
+  "file": "Android/DataStore.md"
  },
  {
   "id": "nc191e544",
   "title": "EditText",
   "section": "Android",
-  "file": "nc191e544.md"
+  "file": "Android/EditText.md"
  },
  {
   "id": "n73ccffa2",
   "title": "Exo player",
   "section": "Android",
-  "file": "n73ccffa2.md"
+  "file": "Android/Exo player.md"
  },
  {
   "id": "n6aea44a8",
   "title": "Gradle build-оптимизация",
   "section": "Android",
-  "file": "n6aea44a8.md"
+  "file": "Android/Gradle build-оптимизация.md"
  },
  {
   "id": "n169239da",
   "title": "Hilt",
   "section": "Android",
-  "file": "n169239da.md"
+  "file": "Android/Hilt.md"
  },
  {
   "id": "n9c6e80ee",
   "title": "Intent",
   "section": "Android",
-  "file": "n9c6e80ee.md"
+  "file": "Android/Intent.md"
  },
  {
   "id": "n548b1dfd",
   "title": "Jetpack Navigation",
   "section": "Android",
-  "file": "n548b1dfd.md"
+  "file": "Android/Jetpack Navigation.md"
  },
  {
   "id": "n45877cc2",
   "title": "ML Kit Barcode Scanning в Android",
   "section": "Android",
-  "file": "n45877cc2.md"
+  "file": "Android/ML Kit Barcode Scanning в Android.md"
  },
  {
   "id": "n77b7d59c",
   "title": "Parcelable vs Serializable",
   "section": "Android",
-  "file": "n77b7d59c.md"
+  "file": "Android/Parcelable vs Serializable.md"
  },
  {
   "id": "n86f930ce",
   "title": "R8, ProGuard, обфускация",
   "section": "Android",
-  "file": "n86f930ce.md"
+  "file": "Android/R8, ProGuard, обфускация.md"
  },
  {
   "id": "n41767d2b",
   "title": "Recycler. ViewPool, PayLoads",
   "section": "Android",
-  "file": "n41767d2b.md"
+  "file": "Android/Recycler. ViewPool, PayLoads.md"
  },
  {
   "id": "nadac1052",
   "title": "RecyclerView, Diff Utils, List Adapter",
   "section": "Android",
-  "file": "nadac1052.md"
+  "file": "Android/RecyclerView, Diff Utils, List Adapter.md"
  },
  {
   "id": "n4baf50b0",
   "title": "Render Thread",
   "section": "Android",
-  "file": "n4baf50b0.md"
+  "file": "Android/Render Thread.md"
  },
  {
   "id": "nc3e83fe0",
   "title": "Retrofit",
   "section": "Android",
-  "file": "nc3e83fe0.md"
+  "file": "Android/Retrofit.md"
  },
  {
   "id": "n90e2fca9",
   "title": "Room",
   "section": "Android",
-  "file": "n90e2fca9.md"
+  "file": "Android/Room.md"
  },
  {
   "id": "neb9f62ee",
   "title": "Room or SharedPreferences",
   "section": "Android",
-  "file": "neb9f62ee.md"
+  "file": "Android/Room or SharedPreferences.md"
  },
  {
   "id": "nc80a0425",
   "title": "Standby Bucket + Doze Mode",
   "section": "Android",
-  "file": "nc80a0425.md"
+  "file": "Android/Standby Bucket + Doze Mode.md"
  },
  {
   "id": "n35522606",
   "title": "ViewModel, SaveStateHandle, SavedStateRegistryOwner",
   "section": "Android",
-  "file": "n35522606.md"
+  "file": "Android/ViewModel, SaveStateHandle, SavedStateRegistryOwner.md"
  },
  {
   "id": "na0598831",
   "title": "WorkManager",
   "section": "Android",
-  "file": "na0598831.md"
+  "file": "Android/WorkManager.md"
  },
  {
   "id": "n9bb8156a",
   "title": "Анимации в Android",
   "section": "Android",
-  "file": "n9bb8156a.md"
+  "file": "Android/Анимации в Android.md"
  },
  {
   "id": "ncde03e3b",
   "title": "Безопасность в Android",
   "section": "Android",
-  "file": "ncde03e3b.md"
+  "file": "Android/Безопасность в Android.md"
  },
  {
   "id": "nc6ca6d52",
   "title": "Вызов в потоке UI",
   "section": "Android",
-  "file": "nc6ca6d52.md"
+  "file": "Android/Вызов в потоке UI.md"
  },
  {
   "id": "nd1f034e7",
   "title": "Передача данных между фрагментами",
   "section": "Android",
-  "file": "nd1f034e7.md"
+  "file": "Android/Передача данных между фрагментами.md"
  },
  {
   "id": "nf555513a",
   "title": "Плотность экрана в Android",
   "section": "Android",
-  "file": "nf555513a.md"
+  "file": "Android/Плотность экрана в Android.md"
  },
  {
   "id": "nd5c4ef08",
   "title": "Приоритеты процессов",
   "section": "Android",
-  "file": "nd5c4ef08.md"
+  "file": "Android/Приоритеты процессов.md"
  },
  {
   "id": "n7c1c04f8",
   "title": "Разница в SDK",
   "section": "Android",
-  "file": "n7c1c04f8.md"
+  "file": "Android/Разница в SDK.md"
  },
  {
   "id": "ndc97a3d6",
   "title": "Сохранение состояние в android и Bundle",
   "section": "Android",
-  "file": "ndc97a3d6.md"
+  "file": "Android/Сохранение состояние в android и Bundle.md"
  },
  {
   "id": "n2c328827",
   "title": "Что такое Manifest",
   "section": "Android",
-  "file": "n2c328827.md"
+  "file": "Android/Что такое Manifest.md"
  },
  {
   "id": "n815c0c6b",
   "title": "DI VS SERVICE LOCATOR",
   "section": "Архитектура",
-  "file": "n815c0c6b.md"
+  "file": "Архитектура/DI VS SERVICE LOCATOR.md"
  },
  {
   "id": "n91ccf0d8",
   "title": "MVI библиотеки",
   "section": "Архитектура",
-  "file": "n91ccf0d8.md"
+  "file": "Архитектура/MVI библиотеки.md"
  },
  {
   "id": "n4dc47c61",
   "title": "SOLID",
   "section": "Архитектура",
-  "file": "n4dc47c61.md"
+  "file": "Архитектура/SOLID.md"
  },
  {
   "id": "n7e80bfe1",
   "title": "UDF (Unidirectional Data Flow)",
   "section": "Архитектура",
-  "file": "n7e80bfe1.md"
+  "file": "Архитектура/UDF (Unidirectional Data Flow).md"
  },
  {
   "id": "n58198a59",
   "title": "Модуляризация",
   "section": "Архитектура",
-  "file": "n58198a59.md"
+  "file": "Архитектура/Модуляризация.md"
  },
  {
   "id": "nfa6658de",
   "title": "Отличия MVI от MVVM,  MVC",
   "section": "Архитектура",
-  "file": "nfa6658de.md"
+  "file": "Архитектура/Отличия MVI от MVVM, MVC.md"
  },
  {
   "id": "n7bed8f36",
   "title": "Отличия между Service Locator и Dependency injection.",
   "section": "Архитектура",
-  "file": "n7bed8f36.md"
+  "file": "Архитектура/Отличия между Service Locator и Dependency injection.md"
  },
  {
   "id": "n3848a7dc",
   "title": "Паттерны",
   "section": "Архитектура",
-  "file": "n3848a7dc.md"
+  "file": "Архитектура/Паттерны.md"
  },
  {
   "id": "n00d68e11",
   "title": "Примеры декораторов",
   "section": "Архитектура",
-  "file": "n00d68e11.md"
+  "file": "Архитектура/Примеры декораторов.md"
  },
  {
   "id": "n3f1b05ad",
   "title": "Примеры стратегии",
   "section": "Архитектура",
-  "file": "n3f1b05ad.md"
+  "file": "Архитектура/Примеры стратегии.md"
  },
  {
   "id": "n64aaf96b",
   "title": "Свой DI на коленке",
   "section": "Архитектура",
-  "file": "n64aaf96b.md"
+  "file": "Архитектура/Свой DI на коленке.md"
  },
  {
   "id": "ncc46c90f",
   "title": "Чистая архитектура",
   "section": "Архитектура",
-  "file": "ncc46c90f.md"
+  "file": "Архитектура/Чистая архитектура.md"
  },
  {
   "id": "ne8f9e5f1",
   "title": "Performance. Baseline и Startup Profiles",
   "section": "Performance",
-  "file": "ne8f9e5f1.md"
+  "file": "Performance/Performance. Baseline и Startup Profiles.md"
  },
  {
   "id": "n91e83ef6",
   "title": "Performance. Обзор и метрики",
   "section": "Performance",
-  "file": "n91e83ef6.md"
+  "file": "Performance/Performance. Обзор и метрики.md"
  },
  {
   "id": "n29c0feb3",
   "title": "Performance. Оптимизация Compose",
   "section": "Performance",
-  "file": "n29c0feb3.md"
+  "file": "Performance/Performance. Оптимизация Compose.md"
  },
  {
   "id": "n33bdfed4",
   "title": "Performance. Память и утечки",
   "section": "Performance",
-  "file": "n33bdfed4.md"
+  "file": "Performance/Performance. Память и утечки.md"
  },
  {
   "id": "n474dd730",
   "title": "Performance. Рендеринг, jank и Macrobenchmark",
   "section": "Performance",
-  "file": "n474dd730.md"
+  "file": "Performance/Performance. Рендеринг, jank и Macrobenchmark.md"
  },
  {
   "id": "nef6bdc97",
   "title": "KMP",
   "section": "KMP",
-  "file": "nef6bdc97.md"
+  "file": "KMP/KMP.md"
  },
  {
   "id": "n6583f884",
   "title": "KMP. Compose Multiplatform",
   "section": "KMP",
-  "file": "n6583f884.md"
+  "file": "KMP/KMP. Compose Multiplatform.md"
  },
  {
   "id": "nf41ce306",
   "title": "KMP. expect-actual",
   "section": "KMP",
-  "file": "nf41ce306.md"
+  "file": "KMP/KMP. expect-actual.md"
  },
  {
   "id": "n7659c972",
   "title": "KMP. iOS interop и корутины",
   "section": "KMP",
-  "file": "n7659c972.md"
+  "file": "KMP/KMP. iOS interop и корутины.md"
  },
  {
   "id": "n2d70b7c8",
   "title": "KMP. Source sets и Gradle",
   "section": "KMP",
-  "file": "n2d70b7c8.md"
+  "file": "KMP/KMP. Source sets и Gradle.md"
  },
  {
   "id": "nd60b2d13",
   "title": "KMP. Библиотеки экосистемы",
   "section": "KMP",
-  "file": "nd60b2d13.md"
+  "file": "KMP/KMP. Библиотеки экосистемы.md"
  },
  {
   "id": "n0ec72427",
   "title": "KMP. Вопросы с собеса",
   "section": "KMP",
-  "file": "n0ec72427.md"
+  "file": "KMP/KMP. Вопросы с собеса.md"
  },
  {
   "id": "n90ea9c5e",
   "title": "KMP. Сборка и доставка iOS-приложения",
   "section": "KMP",
-  "file": "n90ea9c5e.md"
+  "file": "KMP/KMP. Сборка и доставка iOS-приложения.md"
  },
  {
   "id": "n9cb852bc",
   "title": "00 Словарь терминов",
   "section": "System Design",
-  "file": "n9cb852bc.md"
+  "file": "System Design/00 Словарь терминов.md"
  },
  {
   "id": "n888f1e38",
   "title": "01 Путь запроса",
   "section": "System Design",
-  "file": "n888f1e38.md"
+  "file": "System Design/01 Путь запроса.md"
  },
  {
   "id": "na03399af",
   "title": "02 HTTP",
   "section": "System Design",
-  "file": "na03399af.md"
+  "file": "System Design/02 HTTP.md"
  },
  {
   "id": "n2550a79e",
   "title": "03 HTTPS, TLS, SSL",
   "section": "System Design",
-  "file": "n2550a79e.md"
+  "file": "System Design/03 HTTPS, TLS, SSL.md"
  },
  {
   "id": "ne6789c0a",
   "title": "04 Авторизация",
   "section": "System Design",
-  "file": "ne6789c0a.md"
+  "file": "System Design/04 Авторизация.md"
  },
  {
   "id": "n68068a31",
   "title": "05 nginx, reverse proxy, load balancer, API Gateway",
   "section": "System Design",
-  "file": "n68068a31.md"
+  "file": "System Design/05 nginx, reverse proxy, load balancer, API Gateway.md"
  },
  {
   "id": "n0cb98831",
   "title": "06 Redis",
   "section": "System Design",
-  "file": "n0cb98831.md"
+  "file": "System Design/06 Redis.md"
  },
  {
   "id": "n2edc972b",
   "title": "07 Kafka и очереди",
   "section": "System Design",
-  "file": "n2edc972b.md"
+  "file": "System Design/07 Kafka и очереди.md"
  },
  {
   "id": "n83fb733d",
   "title": "08 Базы данных",
   "section": "System Design",
-  "file": "n83fb733d.md"
+  "file": "System Design/08 Базы данных.md"
  },
  {
   "id": "nb45a6286",
   "title": "09 Docker и Kubernetes",
   "section": "System Design",
-  "file": "nb45a6286.md"
+  "file": "System Design/09 Docker и Kubernetes.md"
  },
  {
   "id": "n6bc2ce6d",
   "title": "10 Real-time",
   "section": "System Design",
-  "file": "n6bc2ce6d.md"
+  "file": "System Design/10 Real-time.md"
  },
  {
   "id": "nc7bf1ce1",
   "title": "11 Файлы, CDN, S3",
   "section": "System Design",
-  "file": "nc7bf1ce1.md"
+  "file": "System Design/11 Файлы, CDN, S3.md"
  },
  {
   "id": "nd7a10f21",
   "title": "12 Наблюдаемость",
   "section": "System Design",
-  "file": "nd7a10f21.md"
+  "file": "System Design/12 Наблюдаемость.md"
  },
  {
   "id": "nee8494aa",
   "title": "13 Постановка задачи: ФТ и НФТ",
   "section": "System Design",
-  "file": "nee8494aa.md"
+  "file": "System Design/13 Постановка задачи — ФТ и НФТ.md"
  },
  {
   "id": "nd592a079",
   "title": "14 Схема C4: C2 и DD",
   "section": "System Design",
-  "file": "nd592a079.md"
+  "file": "System Design/14 Схема C4 — C2 и DD.md"
  },
  {
   "id": "na73967ca",
   "title": "15 Распределённые системы: CAP и компромиссы",
   "section": "System Design",
-  "file": "na73967ca.md"
+  "file": "System Design/15 Распределённые системы — CAP и компромиссы.md"
  },
  {
   "id": "nfe60b7d6",
   "title": "16 Событийная архитектура (EDA)",
   "section": "System Design",
-  "file": "nfe60b7d6.md"
+  "file": "System Design/16 Событийная архитектура (EDA).md"
  },
  {
   "id": "n96d19f47",
   "title": "17 CQRS: разделение чтения и записи",
   "section": "System Design",
-  "file": "n96d19f47.md"
+  "file": "System Design/17 CQRS — разделение чтения и записи.md"
  },
  {
   "id": "na692405a",
   "title": "18 Декомпозиция: монолит, микросервисы, Цитадель",
   "section": "System Design",
-  "file": "na692405a.md"
+  "file": "System Design/18 Декомпозиция — монолит, микросервисы, Цитадель.md"
  },
  {
   "id": "n0c8c7f3b",
   "title": "19 Кэширование: уровни и паттерны",
   "section": "System Design",
-  "file": "n0c8c7f3b.md"
+  "file": "System Design/19 Кэширование — уровни и паттерны.md"
  },
  {
   "id": "n96769702",
   "title": "20 Масштабирование БД: где узкое место",
   "section": "System Design",
-  "file": "n96769702.md"
+  "file": "System Design/20 Масштабирование БД — где узкое место.md"
  },
  {
   "id": "n6efc12a6",
   "title": "21 Репликация БД",
   "section": "System Design",
-  "file": "n6efc12a6.md"
+  "file": "System Design/21 Репликация БД.md"
  },
  {
   "id": "n7c4c853d",
   "title": "22 Партиционирование и шардирование",
   "section": "System Design",
-  "file": "n7c4c853d.md"
+  "file": "System Design/22 Партиционирование и шардирование.md"
  },
  {
   "id": "n5ba0e5e6",
   "title": "23 OLTP и OLAP",
   "section": "System Design",
-  "file": "n5ba0e5e6.md"
+  "file": "System Design/23 OLTP и OLAP.md"
  },
  {
   "id": "n97eae2a5",
   "title": "24 Кейс: платформа постов поставщиков",
   "section": "System Design",
-  "file": "n97eae2a5.md"
+  "file": "System Design/24 Кейс — платформа постов поставщиков.md"
  },
  {
   "id": "nde394dd4",
   "title": "System Design с учетом Kotlin Multiplatform (KMP)",
   "section": "System Design",
-  "file": "nde394dd4.md"
+  "file": "System Design/System Design с учетом Kotlin Multiplatform (KMP).md"
  },
  {
   "id": "n87c1abcf",
   "title": "Возможные варианты формирования буфера",
   "section": "System Design",
-  "file": "n87c1abcf.md"
+  "file": "System Design/Возможные варианты формирования буфера.md"
  },
  {
   "id": "necb59aa6",
   "title": "Как вернуть WorkManager к жизни",
   "section": "System Design",
-  "file": "necb59aa6.md"
+  "file": "System Design/Как вернуть WorkManager к жизни.md"
  },
  {
   "id": "n039484de",
   "title": "Как вернуть сделать апдейт изменений если изменились условия связи?",
   "section": "System Design",
-  "file": "n039484de.md"
+  "file": "System Design/Как вернуть сделать апдейт изменений если изменились условия связи.md"
  },
  {
   "id": "ne3927ea1",
   "title": "Кеширование через заголовки",
   "section": "System Design",
-  "file": "ne3927ea1.md"
+  "file": "System Design/Кеширование через заголовки.md"
  },
  {
   "id": "n59b21abd",
   "title": "Конфликты состояний с backend",
   "section": "System Design",
-  "file": "n59b21abd.md"
+  "file": "System Design/Конфликты состояний с backend.md"
  },
  {
   "id": "n79f43ead",
   "title": "Локальный поиск на устройстве",
   "section": "System Design",
-  "file": "n79f43ead.md"
+  "file": "System Design/Локальный поиск на устройстве.md"
  },
  {
   "id": "naa70fba5",
   "title": "Основные разделы и Ключевые принципы мобильного системного дизайна**",
   "section": "System Design",
-  "file": "naa70fba5.md"
+  "file": "System Design/Основные разделы и Ключевые принципы мобильного системного дизайна.md"
  },
  {
   "id": "n90bc1875",
   "title": "Очередь сообщений",
   "section": "System Design",
-  "file": "n90bc1875.md"
+  "file": "System Design/Очередь сообщений.md"
  },
  {
   "id": "n552d634f",
   "title": "План интервью",
   "section": "System Design",
-  "file": "n552d634f.md"
+  "file": "System Design/План интервью.md"
  },
  {
   "id": "n5dbb3805",
   "title": "Решение конфликта если несколько пользваков текст редактируют",
   "section": "System Design",
-  "file": "n5dbb3805.md"
+  "file": "System Design/Решение конфликта если несколько пользваков текст редактируют.md"
  },
  {
   "id": "nd6545ef7",
   "title": "01 Токенизация",
   "section": "AI",
-  "file": "nd6545ef7.md"
+  "file": "AI/01 Токенизация.md"
  },
  {
   "id": "nacfb729d",
   "title": "02 Эмбеддинги",
   "section": "AI",
-  "file": "nacfb729d.md"
+  "file": "AI/02 Эмбеддинги.md"
  },
  {
   "id": "n73aba8d3",
   "title": "03 Self-attention",
   "section": "AI",
-  "file": "n73aba8d3.md"
+  "file": "AI/03 Self-attention.md"
  },
  {
   "id": "nf1e9ce27",
   "title": "04 Генерация: температура, top-k, top-p",
   "section": "AI",
-  "file": "nf1e9ce27.md"
+  "file": "AI/04 Генерация — температура, top-k, top-p.md"
  },
  {
   "id": "ned791d78",
   "title": "05 Память и управление контекстом",
   "section": "AI",
-  "file": "ned791d78.md"
+  "file": "AI/05 Память и управление контекстом.md"
  },
  {
   "id": "n2e02c63a",
   "title": "06 Агенты: harness, субагенты, скиллы, команды",
   "section": "AI",
-  "file": "n2e02c63a.md"
+  "file": "AI/06 Агенты — harness, субагенты, скиллы, команды.md"
  },
  {
   "id": "n71daecec",
   "title": "07 Промпт: из чего состоит и как влияет на ответ",
   "section": "AI",
-  "file": "n71daecec.md"
+  "file": "AI/07 Промпт — из чего состоит и как влияет на ответ.md"
  },
  {
   "id": "n04ab9885",
   "title": "08 Техники промптинга: few-shot, chain of thought, мета-промпт",
   "section": "AI",
-  "file": "n04ab9885.md"
+  "file": "AI/08 Техники промптинга — few-shot, chain of thought, мета-промпт.md"
  },
  {
   "id": "n8d7adc04",
   "title": "09 MCP, скиллы и CLI: как дать агенту инструменты",
   "section": "AI",
-  "file": "n8d7adc04.md"
+  "file": "AI/09 MCP, скиллы и CLI — как дать агенту инструменты.md"
  },
  {
   "id": "ne536ad2b",
   "title": "10 RAG и дообучение: как дать модели знания",
   "section": "AI",
-  "file": "ne536ad2b.md"
+  "file": "AI/10 RAG и дообучение — как дать модели знания.md"
  },
  {
   "id": "n606aa3af",
   "title": "11 Локальная LLM: запуск по шагам",
   "section": "AI",
-  "file": "n606aa3af.md"
+  "file": "AI/11 Локальная LLM — запуск по шагам.md"
  },
  {
   "id": "n8e45b5b3",
   "title": "12 Execution loop: агент на длинной дистанции",
   "section": "AI",
-  "file": "n8e45b5b3.md"
+  "file": "AI/12 Execution loop — агент на длинной дистанции.md"
  },
  {
   "id": "nd5e3ca5b",
   "title": "13 RAG на практике: строим по шагам",
   "section": "AI",
-  "file": "nd5e3ca5b.md"
+  "file": "AI/13 RAG на практике — строим по шагам.md"
  },
  {
   "id": "n8a08ae86",
   "title": "14 Метрики AI-пайплайна: latency, cost, quality, reliability",
   "section": "AI",
-  "file": "n8a08ae86.md"
+  "file": "AI/14 Метрики AI-пайплайна — latency, cost, quality, reliability.md"
  },
  {
   "id": "neffd3014",
   "title": "15 Tool use: как модель вызывает функции через API",
   "section": "AI",
-  "file": "neffd3014.md"
+  "file": "AI/15 Tool use — как модель вызывает функции через API.md"
  },
  {
   "id": "nad2c30c7",
   "title": "16 Workflow или агент: паттерны построения",
   "section": "AI",
-  "file": "nad2c30c7.md"
+  "file": "AI/16 Workflow или агент — паттерны построения.md"
  },
  {
   "id": "n17b48b01",
   "title": "17 Prompt injection и OWASP LLM Top 10",
   "section": "AI",
-  "file": "n17b48b01.md"
+  "file": "AI/17 Prompt injection и OWASP LLM Top 10.md"
  },
  {
   "id": "n2ec1e8b7",
   "title": "18 Векторы и матрицы: математика для LLM",
   "section": "AI",
-  "file": "n2ec1e8b7.md"
+  "file": "AI/18 Векторы и матрицы — математика для LLM.md"
  },
  {
   "id": "n5753b9c2",
   "title": "19 Как модель понимает смысл: «лук» и «мама мыла раму»",
   "section": "AI",
-  "file": "n5753b9c2.md"
+  "file": "AI/19 Как модель понимает смысл — лук и мама мыла раму.md"
  },
  {
   "id": "nb3a2f8d4",
   "title": "20 Обучение: веса, ошибка, градиентный спуск",
   "section": "AI",
-  "file": "nb3a2f8d4.md"
+  "file": "AI/20 Обучение — веса, ошибка, градиентный спуск.md"
  },
  {
   "id": "n710c569c",
   "title": "21 Что происходит после Enter",
   "section": "AI",
-  "file": "n710c569c.md"
+  "file": "AI/21 Что происходит после Enter.md"
  },
  {
   "id": "nd088d071",
   "title": "22 Из модели в ассистента: pretrain, SFT, RLHF",
   "section": "AI",
-  "file": "nd088d071.md"
+  "file": "AI/22 Из модели в ассистента — pretrain, SFT, RLHF.md"
  },
  {
   "id": "n048d4c07",
   "title": "B00 Словарь backend",
   "section": "Backend",
-  "file": "n048d4c07.md"
+  "file": "Backend/B00 Словарь backend.md"
  },
  {
   "id": "nc0decf68",
   "title": "B01 HTTP и REST для сервера",
   "section": "Backend",
-  "file": "nc0decf68.md"
+  "file": "Backend/B01 HTTP и REST для сервера.md"
  },
  {
   "id": "n0b94d9bb",
   "title": "B02 Spring Boot: бины и DI",
   "section": "Backend",
-  "file": "n0b94d9bb.md"
+  "file": "Backend/B02 Spring Boot — бины и DI.md"
  },
  {
   "id": "n56b9b76d",
   "title": "B03 Контроллер и DTO",
   "section": "Backend",
-  "file": "n56b9b76d.md"
+  "file": "Backend/B03 Контроллер и DTO.md"
  },
  {
   "id": "n75bbb185",
   "title": "Иерархия",
   "section": "Исключения",
-  "file": "n75bbb185.md"
+  "file": "Исключения/Иерархия.md"
  },
  {
   "id": "n03dc00b4",
   "title": "Как перехватить все исключения в run time",
   "section": "Исключения",
-  "file": "n03dc00b4.md"
+  "file": "Исключения/Как перехватить все исключения в run time.md"
  },
  {
   "id": "n664d94a2",
   "title": "Atomic принципы",
   "section": "Вопросы с собесов",
-  "file": "n664d94a2.md"
+  "file": "Вопросы с собесов/Atomic принципы.md"
  },
  {
   "id": "n8ddb26c1",
   "title": "ExecutorService",
   "section": "Вопросы с собесов",
-  "file": "n8ddb26c1.md"
+  "file": "Вопросы с собесов/ExecutorService.md"
  },
  {
   "id": "nba62d7b8",
   "title": "HashMap",
   "section": "Вопросы с собесов",
-  "file": "nba62d7b8.md"
+  "file": "Вопросы с собесов/HashMap.md"
  },
  {
   "id": "ncac17f9b",
   "title": "HashSet",
   "section": "Вопросы с собесов",
-  "file": "ncac17f9b.md"
+  "file": "Вопросы с собесов/HashSet.md"
  },
  {
   "id": "nbab055db",
   "title": "LinkedList",
   "section": "Вопросы с собесов",
-  "file": "nbab055db.md"
+  "file": "Вопросы с собесов/LinkedList.md"
  },
  {
   "id": "nd9aca827",
   "title": "TreeSet",
   "section": "Вопросы с собесов",
-  "file": "nd9aca827.md"
+  "file": "Вопросы с собесов/TreeSet.md"
  },
  {
   "id": "nac3022e1",
   "title": "Volatile",
   "section": "Вопросы с собесов",
-  "file": "nac3022e1.md"
+  "file": "Вопросы с собесов/Volatile.md"
  },
  {
   "id": "nc4ab2df5",
   "title": "Атомарность",
   "section": "Вопросы с собесов",
-  "file": "nc4ab2df5.md"
+  "file": "Вопросы с собесов/Атомарность.md"
  },
  {
   "id": "n40fdad81",
   "title": "Базовые примитивные типы",
   "section": "Вопросы с собесов",
-  "file": "n40fdad81.md"
+  "file": "Вопросы с собесов/Базовые примитивные типы.md"
  },
  {
   "id": "n0345d60a",
   "title": "Вопросы про многопоточку от Газпромбанка",
   "section": "Вопросы с собесов",
-  "file": "n0345d60a.md"
+  "file": "Вопросы с собесов/Вопросы про многопоточку от Газпромбанка.md"
  },
  {
   "id": "n69a89c93",
   "title": "Вопросы с собесов про apply",
   "section": "Вопросы с собесов",
-  "file": "n69a89c93.md"
+  "file": "Вопросы с собесов/Вопросы с собесов про apply.md"
  },
  {
   "id": "neea08aae",
   "title": "Главный поток",
   "section": "Вопросы с собесов",
-  "file": "neea08aae.md"
+  "file": "Вопросы с собесов/Главный поток.md"
  },
  {
   "id": "n2c7a337d",
   "title": "Гонка данных",
   "section": "Вопросы с собесов",
-  "file": "n2c7a337d.md"
+  "file": "Вопросы с собесов/Гонка данных.md"
  },
  {
   "id": "n2132d832",
   "title": "Зачем нужен hashCode если equals даёт точное сравнение",
   "section": "Вопросы с собесов",
-  "file": "n2132d832.md"
+  "file": "Вопросы с собесов/Зачем нужен hashCode если equals даёт точное сравнение.md"
  },
  {
   "id": "n792ba689",
   "title": "Как выглядит Bucket при ключах с одинаковым hashCode в HashMap",
   "section": "Вопросы с собесов",
-  "file": "n792ba689.md"
+  "file": "Вопросы с собесов/Как выглядит Bucket при ключах с одинаковым hashCode в HashMap.md"
  },
  {
   "id": "ne88585f7",
   "title": "Как работает HashMap",
   "section": "Вопросы с собесов",
-  "file": "ne88585f7.md"
+  "file": "Вопросы с собесов/Как работает HashMap.md"
  },
  {
   "id": "n7068137d",
   "title": "Как сравниваются ключи в HashMap при одинаковом hashCode",
   "section": "Вопросы с собесов",
-  "file": "n7068137d.md"
+  "file": "Вопросы с собесов/Как сравниваются ключи в HashMap при одинаковом hashCode.md"
  },
  {
   "id": "n852ff890",
   "title": "Коллекции, основные виды",
   "section": "Вопросы с собесов",
-  "file": "n852ff890.md"
+  "file": "Вопросы с собесов/Коллекции, основные виды.md"
  },
  {
   "id": "n13b1aa6a",
   "title": "КОРУТИНЫ",
   "section": "Вопросы с собесов",
-  "file": "n13b1aa6a.md"
+  "file": "Вопросы с собесов/КОРУТИНЫ.md"
  },
  {
   "id": "nd644860c",
   "title": "Оптимизация UI, вопрос с WB",
   "section": "Вопросы с собесов",
-  "file": "nd644860c.md"
+  "file": "Вопросы с собесов/Оптимизация UI, вопрос с WB.md"
  },
  {
   "id": "nc10fea1f",
   "title": "Подготовка к алгоритмической секции",
   "section": "Вопросы с собесов",
-  "file": "nc10fea1f.md"
+  "file": "Вопросы с собесов/Подготовка к алгоритмической секции.md"
  },
  {
   "id": "n3e77cac5",
   "title": "Потоки",
   "section": "Вопросы с собесов",
-  "file": "n3e77cac5.md"
+  "file": "Вопросы с собесов/Потоки.md"
  },
  {
   "id": "ned44f5e9",
   "title": "Почему hashCode не уникален и почему возможны коллизии",
   "section": "Вопросы с собесов",
-  "file": "ned44f5e9.md"
+  "file": "Вопросы с собесов/Почему hashCode не уникален и почему возможны коллизии.md"
  },
  {
   "id": "nbfab3cf8",
   "title": "Почему в коллекциях не используются примитивные типы",
   "section": "Вопросы с собесов",
-  "file": "nbfab3cf8.md"
+  "file": "Вопросы с собесов/Почему в коллекциях не используются примитивные типы.md"
  },
  {
   "id": "nfaee6f29",
   "title": "Пул потоков",
   "section": "Вопросы с собесов",
-  "file": "nfaee6f29.md"
+  "file": "Вопросы с собесов/Пул потоков.md"
  },
  {
   "id": "n3f3564de",
   "title": "Тех собес яндекс",
   "section": "Вопросы с собесов",
-  "file": "n3f3564de.md"
+  "file": "Вопросы с собесов/Тех собес яндекс.md"
  },
  {
   "id": "n1b0daae4",
   "title": "Финансовые форматы",
   "section": "Вопросы с собесов",
-  "file": "n1b0daae4.md"
+  "file": "Вопросы с собесов/Финансовые форматы.md"
  },
  {
   "id": "n2589e283",
   "title": "Что означает число которое возвращает hashCode",
   "section": "Вопросы с собесов",
-  "file": "n2589e283.md"
+  "file": "Вопросы с собесов/Что означает число которое возвращает hashCode.md"
  },
  {
   "id": "n9a9707c6",
   "title": "CityDrive",
   "section": "Общие вопросы",
-  "file": "n9a9707c6.md"
+  "file": "Общие вопросы/CityDrive.md"
  },
  {
   "id": "nc85f68fa",
   "title": "CodeReview",
   "section": "Общие вопросы",
-  "file": "nc85f68fa.md"
+  "file": "Общие вопросы/CodeReview.md"
  },
  {
   "id": "n8afc2cf2",
   "title": "Fragment transaction",
   "section": "Общие вопросы",
-  "file": "n8afc2cf2.md"
+  "file": "Общие вопросы/Fragment transaction.md"
  },
  {
   "id": "nf40b27d6",
   "title": "HTTP",
   "section": "Общие вопросы",
-  "file": "nf40b27d6.md"
+  "file": "Общие вопросы/HTTP.md"
  },
  {
   "id": "nb25ec96a",
   "title": "WebSocket для чего",
   "section": "Общие вопросы",
-  "file": "nb25ec96a.md"
+  "file": "Общие вопросы/WebSocket для чего.md"
  },
  {
   "id": "na15b33a9",
   "title": "Атомарность и Транзакции",
   "section": "Общие вопросы",
-  "file": "na15b33a9.md"
+  "file": "Общие вопросы/Атомарность и Транзакции.md"
  },
  {
   "id": "n4ded2826",
   "title": "Вопросы с WB",
   "section": "Общие вопросы",
-  "file": "n4ded2826.md"
+  "file": "Общие вопросы/Вопросы с WB.md"
  },
  {
   "id": "n65f31f96",
   "title": "Задача на flow от Совкомбанка",
   "section": "Общие вопросы",
-  "file": "n65f31f96.md"
+  "file": "Общие вопросы/Задача на flow от Совкомбанка.md"
  },
  {
   "id": "nc3114a31",
   "title": "Задача на оптимизацию Compse кода c WB",
   "section": "Общие вопросы",
-  "file": "nc3114a31.md"
+  "file": "Общие вопросы/Задача на оптимизацию Compse кода c WB.md"
  },
  {
   "id": "n446474b3",
   "title": "Задача на рефакторинг от Т-Банка",
   "section": "Общие вопросы",
-  "file": "n446474b3.md"
+  "file": "Общие вопросы/Задача на рефакторинг от Т-Банка.md"
  },
  {
   "id": "n285f1ac8",
   "title": "Задача от VK на лайвкодинг",
   "section": "Общие вопросы",
-  "file": "n285f1ac8.md"
+  "file": "Общие вопросы/Задача от VK на лайвкодинг.md"
  },
  {
   "id": "ne4d084f0",
   "title": "Задача по легенде с Я. Кеш и Mutex",
   "section": "Общие вопросы",
-  "file": "ne4d084f0.md"
+  "file": "Общие вопросы/Задача по легенде с Я. Кеш и Mutex.md"
  },
  {
   "id": "n0ea360a5",
   "title": "Задача с Авито",
   "section": "Общие вопросы",
-  "file": "n0ea360a5.md"
+  "file": "Общие вопросы/Задача с Авито.md"
  },
  {
   "id": "n64fc9e32",
   "title": "Корутины от Альфы",
   "section": "Общие вопросы",
-  "file": "n64fc9e32.md"
+  "file": "Общие вопросы/Корутины от Альфы.md"
  },
  {
   "id": "n0897efd6",
   "title": "Метод main в Android",
   "section": "Общие вопросы",
-  "file": "n0897efd6.md"
+  "file": "Общие вопросы/Метод main в Android.md"
  },
  {
   "id": "ndb793edb",
   "title": "Могут ли объекты перемещаться в памяти",
   "section": "Общие вопросы",
-  "file": "ndb793edb.md"
+  "file": "Общие вопросы/Могут ли объекты перемещаться в памяти.md"
  },
  {
   "id": "n60517847",
   "title": "Передача точной геолокации с интервалом времени",
   "section": "Общие вопросы",
-  "file": "n60517847.md"
+  "file": "Общие вопросы/Передача точной геолокации с интервалом времени.md"
  },
  {
   "id": "n4f25e926",
   "title": "Пиздец от Яндекса",
   "section": "Общие вопросы",
-  "file": "n4f25e926.md"
+  "file": "Общие вопросы/Пиздец от Яндекса.md"
  },
  {
   "id": "n86449b4d",
   "title": "Приватный конструктор",
   "section": "Общие вопросы",
-  "file": "n86449b4d.md"
+  "file": "Общие вопросы/Приватный конструктор.md"
  },
  {
   "id": "n64eaa869",
   "title": "Решение вопросов с собеседования яндекс",
   "section": "Общие вопросы",
-  "file": "n64eaa869.md"
+  "file": "Общие вопросы/Решение вопросов с собеседования яндекс.md"
  },
  {
   "id": "n1ae30f79",
   "title": "Создание своего Executer",
   "section": "Общие вопросы",
-  "file": "n1ae30f79.md"
+  "file": "Общие вопросы/Создание своего Executer.md"
  },
  {
   "id": "n5ffa4d87",
   "title": "Способы передачи геолокации в фоновом режиме",
   "section": "Общие вопросы",
-  "file": "n5ffa4d87.md"
+  "file": "Общие вопросы/Способы передачи геолокации в фоновом режиме.md"
  },
  {
   "id": "n920adce2",
   "title": "Х5",
   "section": "Общие вопросы",
-  "file": "n920adce2.md"
+  "file": "Общие вопросы/Х5.md"
  }
 ]

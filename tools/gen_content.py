@@ -6,7 +6,7 @@ Usage:
   python3 tools/gen_content.py --check              exit 1 and list stale/orphan files, write nothing
   python3 tools/gen_content.py --allow-removed l0.9 allow a lesson id to leave index.json
 
-Inputs: the bundled note 05 (files/kb/n07ed966c.md) and content/authoring/<id>.md. Outputs: files/content/index.json,
+Inputs: the bundled note 05 (files/kb/Алгоритмы/05 Тренажёр решений.md) and content/authoring/<id>.md. Outputs: files/content/index.json,
 files/content/lessons/<id>.json, commonTest/.../lesson/ReferenceSolutionsTest.kt (reference/ok/
 acceptable variants, JVM + Native) and androidHostTest/resources/wrong_variants.json (one full
 program per wrong (hole, chip) pair plus one "control" reference per lesson, classified on JVM by
@@ -66,7 +66,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RES = "shared/src/commonMain/composeResources/files"
-NOTE = RES + "/kb/n07ed966c.md"
+NOTE = RES + "/kb/Алгоритмы/05 Тренажёр решений.md"
 AUTHORING = "content/authoring"
 INDEX = RES + "/content/index.json"
 LESSONS = RES + "/content/lessons"

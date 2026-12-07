@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import gen_content  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-NOTE_REL = "shared/src/commonMain/composeResources/files/kb/n07ed966c.md"
+NOTE_REL = "shared/src/commonMain/composeResources/files/kb/Алгоритмы/05 Тренажёр решений.md"
 L04_REL = "shared/src/commonMain/composeResources/files/content/lessons/l0.4.json"
 NOTE_LINES = (ROOT / NOTE_REL).read_text(encoding="utf-8").splitlines()
 L04 = json.loads((ROOT / L04_REL).read_text(encoding="utf-8"))

@@ -74,7 +74,7 @@ class KbContentTest {
     fun oldIdsStable() {
         assertTrue(entries.size >= 217, "entries=${entries.size}")
         val byId = entries.associateBy { it.id }
-        // Phase 01.1 ids: gen_content.py reads kb/n07ed966c.md, links and nav state may hold the others.
+        // Phase 01.1 ids: gen_content.py reads kb/Алгоритмы/05 Тренажёр решений.md, links and nav state may hold the others.
         """n054ccc1e n056e6b1c n07ed966c n0875a2bf n08afb307 n17006052 n20407d85 n3aa07ae9 n3cf4f903 n3f4be5ed n3f836927
            n4e5e7ef4 n6f3f2844 n87785994 n87d0fd88 n9e62f72d n9e814012 nb2db8dca nd0ce2057 nde479513 ne8e12a31 ned5215b7
            nef21c1e1""".split(Regex("\\s+")).filter { it.isNotEmpty() }.also { assertEquals(23, it.size) }.forEach {
