@@ -170,6 +170,7 @@ None yet.
 | fast | Спека Backend из ветки ccr-… → бэклог тем `docs/superpowers/specs/backend-ideas-bk.md`, ветка удалена | 2026-11-30 | — |
 | 261207-ai2 | AI-заметки 18–22 (векторы, смысл, обучение, после Enter, ассистент) + текст доклада | 2026-12-07 | [261207-ai2](./quick/261207-ai2-kb-ai-math-training-assistant-talk/) |
 | 261207-kbn | Понятные имена файлов заметок: kb/<раздел>/<заголовок>.md | 2026-12-07 | [261207-kbn](./quick/261207-kbn-kb-readable-file-names/) |
+| 261207-rpe | Доклад про LLM: заголовок слайда 8, 18 минут, мелкие расхождения слайдов и текста | 2026-12-07 | [261207-rpe](./quick/261207-rpe-fix-talk-deck-mismatches/) |
 
 ## Deferred Items
 
