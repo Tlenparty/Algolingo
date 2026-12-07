@@ -1236,6 +1236,36 @@
   "file": "n17b48b01.md"
  },
  {
+  "id": "n2ec1e8b7",
+  "title": "18 Векторы и матрицы: математика для LLM",
+  "section": "AI",
+  "file": "n2ec1e8b7.md"
+ },
+ {
+  "id": "n5753b9c2",
+  "title": "19 Как модель понимает смысл: «лук» и «мама мыла раму»",
+  "section": "AI",
+  "file": "n5753b9c2.md"
+ },
+ {
+  "id": "nb3a2f8d4",
+  "title": "20 Обучение: веса, ошибка, градиентный спуск",
+  "section": "AI",
+  "file": "nb3a2f8d4.md"
+ },
+ {
+  "id": "n710c569c",
+  "title": "21 Что происходит после Enter",
+  "section": "AI",
+  "file": "n710c569c.md"
+ },
+ {
+  "id": "nd088d071",
+  "title": "22 Из модели в ассистента: pretrain, SFT, RLHF",
+  "section": "AI",
+  "file": "nd088d071.md"
+ },
+ {
   "id": "n048d4c07",
   "title": "B00 Словарь backend",
   "section": "Backend",

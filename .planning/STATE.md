@@ -28,7 +28,7 @@ See: .planning/PROJECT.md (updated 2026-10-21)
 Phase: 14 (Level 2 Easy Lessons) — COMPLETE
 Plan: 4 of 4
 Status: Phase 14 complete (4/4 plans, devices verified: 14-VERIFICATION-DEVICES.md)
-Last activity: 2026-11-30 - quick 261130-ai1: раздел AI в базе знаний, заметки 01–14
+Last activity: 2026-12-07 - quick 261207-ai2: AI-заметки 18–22 + текст доклада
 
 Progress: [██████████] 99%
 
@@ -168,6 +168,7 @@ None yet.
 | 261201-h9x | KB, раздел AI: 15 Tool use, 16 Workflow или агент, 17 Prompt injection и OWASP LLM Top 10 | 2026-12-01 | [261201-h9x](./quick/261201-h9x-kb-ai-prompt-injection-workflow-vs-agent/) |
 | 261031-arc | Слои data/domain/presentation и MVI на всех экранах | 2026-10-31 | [261031-arc](./quick/261031-arc-clean-layers/) |
 | fast | Спека Backend из ветки ccr-… → бэклог тем `docs/superpowers/specs/backend-ideas-bk.md`, ветка удалена | 2026-11-30 | — |
+| 261207-ai2 | AI-заметки 18–22 (векторы, смысл, обучение, после Enter, ассистент) + текст доклада | 2026-12-07 | [261207-ai2](./quick/261207-ai2-kb-ai-math-training-assistant-talk/) |
 
 ## Deferred Items
 
